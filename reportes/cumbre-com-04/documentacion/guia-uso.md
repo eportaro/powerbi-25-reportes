@@ -10,6 +10,7 @@ unidades. Elegir un mes y, si hace falta, una o varias tiendas o canales.
 | Mes (uno) | Fija el mes y el acumulado de enero a ese mes. No recorta la tendencia |
 | Tienda o canal | Filtra tarjetas, tabla y tendencia. El corporativo no tiene meta |
 | Venta neta · mes | Venta oficial del mes, con el acumulado debajo. Incluye el corporativo |
+| Avance | Venta con meta entre la meta. Si la selección incluye corporativo, la nota dice «sin corporativo» porque esa venta no entra |
 | Avance vs meta · mes y acumulado | Venta de tiendas y web / meta sin IGV. Verde si llega, rojo si no; «Sin meta» si la selección no tiene |
 | Conversión web · mes | Pedidos pagados / sesiones GA4 de los días con export completo. Es toda la web: no responde a la unidad |
 | Por tienda y canal | Venta, meta y avance del mes y acumulados, y ticket promedio (solo tiendas) |

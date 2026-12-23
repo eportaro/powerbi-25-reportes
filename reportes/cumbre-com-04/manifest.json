@@ -336,8 +336,8 @@
     },
     {
       "path": "datos/modelo/ControlCalidad.csv",
-      "sha256": "b19eb42478172650038196d4b317d8c226d5e8a7a46b772fe26c3879047c1270",
-      "bytes": 854
+      "sha256": "ddfdb0ef6f681635bac66656dfd7694c887458ecaeb1ef0678791f48ae3b80eb",
+      "bytes": 880
     },
     {
       "path": "datos/modelo/DimFecha.csv",
@@ -371,8 +371,8 @@
     },
     {
       "path": "documentacion/guia-uso.md",
-      "sha256": "0b5a864eafae9020b8f1161ef85c51853995ed9c86085f3a65823befb629cb11",
-      "bytes": 1947
+      "sha256": "7f9108c519de3724514694e8133c12503cd0f2004adcb7ea0ae048a416694eae",
+      "bytes": 2088
     },
     {
       "path": "documentacion/indicadores.md",
@@ -391,8 +391,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "c480800cf789bda3178eba5089ed3724a4e24c06b5092568234c64ecc1a1ac0c",
-      "bytes": 3392
+      "sha256": "02e87a0fef56045d11647fec1730c4ee0f0f71bc00f29719577ae73166d683d1",
+      "bytes": 3550
     },
     {
       "path": "reporte/cumbre-com-04.pbip",
@@ -681,8 +681,8 @@
     },
     {
       "path": "reporte/cumbre-com-04.Report/definition/pages/ventas/visuals/uni_sub/visual.json",
-      "sha256": "8ff3c8f933f4bbe54c582526fcf98d0f8630cb96790401e1db177878cdd5fccb",
-      "bytes": 2533
+      "sha256": "501ee82fbcbfd8c239f0ab039c15150691b40bdb1b8ef45a54a93379f3adb5cb",
+      "bytes": 2537
     },
     {
       "path": "reporte/cumbre-com-04.Report/definition/pages/ventas/visuals/uni_tabla/visual.json",
@@ -776,8 +776,8 @@
     },
     {
       "path": "reporte/cumbre-com-04.SemanticModel/definition/tables/FactMeta.tmdl",
-      "sha256": "c0666845b18cfd91254fdea28af713cb361f99b3c3de6e890846aab28dd9bfd8",
-      "bytes": 4984
+      "sha256": "430c27ed3fc54b14f376414175b981025bfebb634670d84c4eb1d9f29df4878b",
+      "bytes": 5334
     },
     {
       "path": "reporte/cumbre-com-04.SemanticModel/definition/tables/FactPuente.tmdl",

@@ -12,24 +12,28 @@ metas/cartera/equivalencias/ajuste de cierre. Conexión SQL real no ejecutada.
 3. Actualice y guarde. Esta copia portable no se ha refrescado en otra PC.
 
 Modelo de tres hechos, cinco dimensiones y ocho relaciones unidireccionales.
-23 medidas DAX en cuatro carpetas; dos páginas: Resultado comercial y Conciliación.
-Motor comprobado contra RAW independiente: 98 contextos / 2.262 controles.
+26 medidas DAX en cinco carpetas: 23 indicadores y 3 que solo dan color. Dos páginas:
+Resultado comercial y Conciliación. Los 23 indicadores se comprobaron en el motor contra
+RAW independiente: 98 contextos / 2.262 controles.
 
 Los datos originales se conservan en `datos/fuentes`; el modelo procesado está
 en `datos/modelo`. Desktop refresca el modelo procesado, no ejecuta el ETL.
-Reglas, definiciones y guía están en `documentacion`. El PBIP conserva la revisión
-visual 2 guardada y comprobada en Desktop. PDF/PNG son la exportación nativa anterior
-conservada; no representan necesariamente la distribución actual del PBIP.
+Reglas, definiciones y guía están en `documentacion`. El PBIP es la revisión
+visual 3: conserva la distribución de la 2, comprobada en Desktop, y cambia colores por
+estado y textos. Falta abrir la 3 en Desktop. PDF/PNG son de una exportación anterior y no
+muestran esos cambios.
 
 ## English
 
 Fictional ERP migration and account-assignment case. Open the PBIP, set DataFolder
 to this package's absolute `datos/modelo` directory, then refresh and save.
-The package contains synthetic RAW sources, eight model tables, 23 DAX measures,
-two native report pages and the original PDF export. 98 engine contexts / 2,262
-checks match an independent RAW reconstruction. The portable copy has not been
-refreshed on another computer. The PBIP preserves the saved and Desktop-reviewed
-second layout revision. PDF/PNG files preserve the previous native export and may
-differ from the current interactive layout.
+The package contains synthetic RAW sources, eight model tables, 26 DAX measures
+(23 indicators and 3 that only set colors), two native report pages and the original PDF
+export. For the 23 indicators, 98 engine contexts / 2,262 checks match an independent RAW
+reconstruction. The portable copy has not been
+refreshed on another computer. The PBIP is the third visual revision: it keeps the
+Desktop-reviewed layout of the second and changes status colors and wording. The third has
+not been opened in Desktop yet. PDF/PNG files come from an earlier export and do not show
+those changes.
 
 Publication is handled separately; the gallery card remains `ready:false`.

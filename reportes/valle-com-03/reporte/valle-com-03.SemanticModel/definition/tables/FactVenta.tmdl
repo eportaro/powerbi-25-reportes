@@ -140,6 +140,24 @@ table FactVenta
 		displayFolder: 04 Contexto
 		lineageTag: baa413bc-1c45-5999-a499-f7582ff7398f
 
+	/// Verde si el cumplimiento llega a 100 %, rojo si no, gris si no es evaluable.
+	measure 'Color cumplimiento' = IF ( ISBLANK ( [Cumplimiento] ), "#657886", IF ( [Cumplimiento] >= 1, "#087F73", "#B4232A" ) )
+		isHidden
+		displayFolder: 05 Formato
+		lineageTag: 8e9b7362-7f3c-5107-bb19-2aa71356ff1d
+
+	/// Verde si están todas las fuentes del período, rojo si falta alguna entrega, gris sin período.
+	measure 'Color cobertura' = IF ( [Meses seleccionados] = 0, "#657886", IF ( [Meses pendientes] > 0, "#B4232A", "#087F73" ) )
+		isHidden
+		displayFolder: 05 Formato
+		lineageTag: 6decaff5-5514-501f-a1cc-8cc24e5764ae
+
+	/// Verde si el puente cierra al céntimo, rojo si no, gris sin venta recibida.
+	measure 'Color diferencia de puente' = IF ( ISBLANK ( [Diferencia de puente] ), "#657886", IF ( ABS ( [Diferencia de puente] ) < 0.005, "#087F73", "#B4232A" ) )
+		isHidden
+		displayFolder: 05 Formato
+		lineageTag: c837a0d0-2407-5a69-8d20-2bf81bc2bb33
+
 	column line_id
 		dataType: string
 		isHidden

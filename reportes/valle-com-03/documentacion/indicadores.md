@@ -231,3 +231,33 @@ Formato: `"S/ "#,0.00`. Técnico oculto: False.
 ```dax
 CALCULATE ( [Venta recibida], KEEPFILTERS ( FactVenta[sin_historia] = 1 ) )
 ```
+
+## 05 Formato · Color cumplimiento
+
+Verde si el cumplimiento llega a 100 %, rojo si no, gris si no es evaluable.
+
+Técnico oculto: True.
+
+```dax
+IF ( ISBLANK ( [Cumplimiento] ), "#657886", IF ( [Cumplimiento] >= 1, "#087F73", "#B4232A" ) )
+```
+
+## 05 Formato · Color cobertura
+
+Verde si están todas las fuentes del período, rojo si falta alguna entrega, gris sin período.
+
+Técnico oculto: True.
+
+```dax
+IF ( [Meses seleccionados] = 0, "#657886", IF ( [Meses pendientes] > 0, "#B4232A", "#087F73" ) )
+```
+
+## 05 Formato · Color diferencia de puente
+
+Verde si el puente cierra al céntimo, rojo si no, gris sin venta recibida.
+
+Técnico oculto: True.
+
+```dax
+IF ( ISBLANK ( [Diferencia de puente] ), "#657886", IF ( ABS ( [Diferencia de puente] ) < 0.005, "#087F73", "#B4232A" ) )
+```

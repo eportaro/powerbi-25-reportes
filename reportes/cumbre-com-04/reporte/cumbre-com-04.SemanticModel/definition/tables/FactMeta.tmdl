@@ -59,11 +59,12 @@ table FactMeta
 		displayFolder: Tarjetas
 		lineageTag: 6fb79c0a-978b-57f2-bcaa-7bfc1874d784
 
-	/// Texto de tarjeta: meta mes y diferencia en soles.
+	/// Texto de tarjeta: meta mes y diferencia en soles. Avisa si la venta de la selección incluye corporativo, que no tiene meta.
 	measure 'Tarjeta meta mes' =
 			VAR _d = [Venta con meta mes] - [Meta mes]
 			RETURN IF ( ISBLANK ( [Meta mes] ), "La selección no tiene meta",
-				"Meta " & "S/ " & FORMAT ( [Meta mes], "#,0" ) & " · " & IF ( _d >= 0, "+", "−" ) & "S/ " & FORMAT ( ABS ( _d ), "#,0" ) )
+				"Meta " & "S/ " & FORMAT ( [Meta mes], "#,0" ) & " · " & IF ( _d >= 0, "+", "−" ) & "S/ " & FORMAT ( ABS ( _d ), "#,0" )
+				& IF ( ABS ( [Venta neta mes] - [Venta con meta mes] ) > 0.005, " sin corporativo", "" ) )
 		displayFolder: Tarjetas
 		lineageTag: 69886c70-b4f1-5d2c-9fd2-bc9f5503698b
 
@@ -74,11 +75,12 @@ table FactMeta
 		displayFolder: Tarjetas
 		lineageTag: 0824442b-2abc-534b-8ca0-3589a5aef7e2
 
-	/// Texto de tarjeta: meta acumulado y diferencia en soles.
+	/// Texto de tarjeta: meta acumulado y diferencia en soles. Avisa si la venta de la selección incluye corporativo, que no tiene meta.
 	measure 'Tarjeta meta acumulado' =
 			VAR _d = [Venta con meta acumulado] - [Meta acumulado]
 			RETURN IF ( ISBLANK ( [Meta acumulado] ), "La selección no tiene meta",
-				"Meta " & "S/ " & FORMAT ( [Meta acumulado], "#,0" ) & " · " & IF ( _d >= 0, "+", "−" ) & "S/ " & FORMAT ( ABS ( _d ), "#,0" ) )
+				"Meta " & "S/ " & FORMAT ( [Meta acumulado], "#,0" ) & " · " & IF ( _d >= 0, "+", "−" ) & "S/ " & FORMAT ( ABS ( _d ), "#,0" )
+				& IF ( ABS ( [Venta neta acumulado] - [Venta con meta acumulado] ) > 0.005, " sin corporativo", "" ) )
 		displayFolder: Tarjetas
 		lineageTag: 2c03b602-da2c-5756-bb39-f7fd9097acd2
 

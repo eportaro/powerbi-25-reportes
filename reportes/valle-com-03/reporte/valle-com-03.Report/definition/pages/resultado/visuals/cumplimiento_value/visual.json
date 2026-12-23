@@ -56,8 +56,13 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#087F73'"
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "FactVenta"
+                        }
+                      },
+                      "Property": "Color cumplimiento"
                     }
                   }
                 }

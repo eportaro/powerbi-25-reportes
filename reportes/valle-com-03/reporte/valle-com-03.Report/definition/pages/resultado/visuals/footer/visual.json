@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Mes faltante: cierre y cumplimiento no evaluables; venta recibida se conserva como parcial. Fuentes CSV + Excel; SQL real pendiente.",
+                    "value": "Si falta un mes, el cierre y el cumplimiento quedan sin valor; la venta recibida se muestra como parcial.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "9pt",

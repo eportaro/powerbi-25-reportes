@@ -39,7 +39,8 @@ Reglas e indicadores completos en `documentacion/`.
 La comprobación previa en el motor comparó 576 valores en 72 combinaciones
 de mes y unidad con un cálculo independiente, y probó claves, montos y filtros del modelo. La copia portable
 cambia únicamente el parámetro DataFolder y excluye cachés. Las imágenes son el render PNG del PDF exportado
-desde Power BI Desktop; el PDF original va al lado. Se publica el proyecto descargable; no es un enlace
+desde Power BI Desktop; el PDF original va al lado. Son anteriores a tres ajustes de texto: la nota «sin
+corporativo» de las tarjetas de avance, el aviso de Cusco junto a la tabla y los controles C06 y C07. Se publica el proyecto descargable; no es un enlace
 interactivo del servicio Power BI.
 
 ## PDF e imágenes
