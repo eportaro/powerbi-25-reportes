@@ -3,9 +3,9 @@
   "name": "costo_note",
   "position": {
     "x": 1160,
-    "y": 254,
+    "y": 247,
     "width": 244,
-    "height": 24,
+    "height": 32,
     "z": 29000,
     "tabOrder": 29000
   },

@@ -80,6 +80,20 @@ RETURN IF ( ISBLANK ( _mes ), BLANK (),
     CALCULATE ( [Brecha cierre mes], KEEPFILTERS ( DimMes[periodo] = _mes ) ) )
 ```
 
+## Detalle de la brecha
+
+Área con la mayor brecha absoluta del último mes seleccionado y suma de las demás. Evita que faltantes y excedentes se compensen sin decirlo.
+
+```dax
+VAR _areas = ADDCOLUMNS ( VALUES ( DimArea[nombre] ), "@brecha", [Brecha al cierre] )
+VAR _mayor = TOPN ( 1, _areas, ABS ( [@brecha] ), DESC, DimArea[nombre], ASC )
+VAR _valor = MAXX ( _mayor, [@brecha] )
+RETURN IF ( ISBLANK ( [Último mes seleccionado] ), BLANK (),
+    IF ( _valor = 0, "Cada área está en su plan",
+    MAXX ( _mayor, DimArea[nombre] ) & " " & FORMAT ( _valor, "+0;-0" )
+    & IF ( COUNTROWS ( _areas ) > 1, " · demás áreas " & FORMAT ( [Brecha al cierre] - _valor, "+0;-0;0" ) ) ) )
+```
+
 ## Altas del período
 
 Altas de contratos en meses seleccionados. Reingreso tras intervalo cuenta alta; traslado no.

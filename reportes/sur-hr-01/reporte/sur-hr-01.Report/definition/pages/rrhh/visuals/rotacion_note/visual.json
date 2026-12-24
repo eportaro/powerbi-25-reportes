@@ -3,9 +3,9 @@
   "name": "rotacion_note",
   "position": {
     "x": 879,
-    "y": 254,
+    "y": 247,
     "width": 244,
-    "height": 24,
+    "height": 32,
     "z": 25000,
     "tabOrder": 25000
   },

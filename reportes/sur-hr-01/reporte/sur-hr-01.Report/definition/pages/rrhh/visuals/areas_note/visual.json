@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "areas_note",
   "position": {
-    "x": 40.410761266231013,
-    "y": 638.75074259526434,
+    "x": 40.41076126623101,
+    "y": 638.7507425952643,
     "z": 38000,
-    "height": 29.982177713655268,
+    "height": 29.98217771365527,
     "width": 779.536620555037,
     "tabOrder": 38000
   },
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Personas del último cierre · índice y costo del período",
+                    "value": "Personas del último cierre · la brecha no equivale a vacantes · índice y costo del período",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "8.2pt",

@@ -105,7 +105,7 @@
       "dataPoint": [
         {
           "properties": {
-            "defaultColor": {
+            "fill": {
               "solid": {
                 "color": {
                   "expr": {
@@ -116,6 +116,27 @@
                 }
               }
             }
+          },
+          "selector": {
+            "metadata": "FactDotacion.Personas cierre mes"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#087F73'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "FactDotacion.Plan cierre mes"
           }
         }
       ],
