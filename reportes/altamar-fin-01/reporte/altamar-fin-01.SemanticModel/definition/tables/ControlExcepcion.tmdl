@@ -86,15 +86,24 @@ table ControlExcepcion
 
 		annotation SummarizationSetBy = Automatic
 
+	column excepcion
+		dataType: string
+		lineageTag: 18c897b7-5471-54a1-8408-9ee8b934ec04
+		summarizeBy: none
+		sourceColumn: excepcion
+
+		annotation SummarizationSetBy = Automatic
+
 	partition ControlExcepcion = m
 		mode: import
 		source =
 				let
 				    Source = Csv.Document(File.Contents(DataFolder & "\ControlExcepcion.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
 				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"excepcion_id", type text}, {"tipo", type text}, {"asiento", type text}, {"periodo", type text}, {"centro_costo", type text}, {"codigo_linea", type text}, {"importe_pen", Currency.Type}, {"tratamiento", type text}, {"fuente", type text}}, "en-US")
+				    Typed = Table.TransformColumnTypes(Promoted, {{"excepcion_id", type text}, {"tipo", type text}, {"asiento", type text}, {"periodo", type text}, {"centro_costo", type text}, {"codigo_linea", type text}, {"importe_pen", Currency.Type}, {"tratamiento", type text}, {"fuente", type text}}, "en-US"),
+				    Labeled = Table.AddColumn(Typed, "excepcion", each Record.FieldOrDefault([PERIODO_ABIERTO = "Periodo abierto", SIN_CENTRO = "Sin centro de costo", MAPEO_PENDIENTE_EXCEL = "Mapeo pendiente", PRESUPUESTO_SOLO_ANUAL = "Presupuesto solo anual", EXCLUIDO_ANULADO = "Asiento anulado", EXCLUIDO_BORRADOR = "Asiento en borrador", DESCUADRE_ACEPTADO = "Descuadre aceptado"], [tipo], [tipo]), type text)
 				in
-				    Typed
+				    Labeled
 
 	annotation PBI_ResultType = Table
 
