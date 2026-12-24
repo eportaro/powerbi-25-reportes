@@ -3,9 +3,9 @@
   "name": "coverage_detail_panel",
   "position": {
     "x": 24,
-    "y": 674,
+    "y": 654,
     "width": 950,
-    "height": 213,
+    "height": 233,
     "z": 41000,
     "tabOrder": 41000
   },

@@ -192,7 +192,7 @@
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/bridge_panel/visual.json",
-      "sha256": "b42c579f85ff5944434635876f2c453671a8d09b093ff0e6f098a87f12bc67b4",
+      "sha256": "d3bb63306b106fe930743cc33272cdba98bb7b0960eea855a82505838be6b91d",
       "bytes": 2821
     },
     {
@@ -222,22 +222,22 @@
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/coverage_detail_note/visual.json",
-      "sha256": "0b979f205e0856707e0ec73cb31a53dd48f74a36a0beb6b07c4f21582dde92f7",
-      "bytes": 2513
+      "sha256": "acb1c3795f63d580160bef1b0d0c5116c472317fb575d253fb1d74b31c0a0790",
+      "bytes": 2498
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/coverage_detail_panel/visual.json",
-      "sha256": "b7ca54fad0561df0bbe5a7124f61a5907df47c697a7ce5eb9f86361045aab0a1",
+      "sha256": "6d3ec0cb4b47c593fabae159a919febd33b4623f2c601270eb8aab9b9d678a7d",
       "bytes": 2830
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/coverage_detail_title/visual.json",
-      "sha256": "2a306bf7e695424b46d4caeb2974607f2c586803aa7abf0d30d0bd5f7397cfd5",
+      "sha256": "1ba7f629cf3d3422dec0a6b4c5cc2d78f72f9686f9fd381c12d495192776d0fe",
       "bytes": 2499
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/coverage_table/visual.json",
-      "sha256": "a28850684b116a6e530b71b1c2288a2b4426b9fdd162691d82164e1cf3782877",
+      "sha256": "67e3f6032767d467d9a46760c85c2ee4400813f1aab43d5c4009a1c463ac0572",
       "bytes": 5561
     },
     {
