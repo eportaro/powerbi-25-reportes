@@ -187,6 +187,29 @@ table FactVentaLinea
 		displayFolder: 06 Avance sin detalle
 		lineageTag: 85cc49a8-9598-58af-a2eb-8b3db365c2be
 
+	measure 'Período mostrado' =
+			VAR mes=SELECTEDVALUE(DimMes[MesKey])
+			VAR corte=MAX(DimCorte[DatosHasta])
+			VAR inicio=DATE(INT(mes/100),MOD(mes,100),1)
+			RETURN IF(ISBLANK(mes),"Varios meses",FORMAT(inicio,"mmmm yyyy","es-PE")&IF(mes=YEAR(corte)*100+MONTH(corte)," · del 1 al "&DAY(corte),""))
+		displayFolder: 07 Lectura
+		lineageTag: ee4b4d4e-4d4a-536b-8d6d-d3309d7e03f9
+
+	measure 'Corte de datos' = FORMAT(MAX(DimCorte[DatosHasta]),"dd mmm yyyy","es-PE")&" · extraído "&FORMAT(MAX(DimCorte[Extraccion]),"dd mmm hh:nn","es-PE")
+		displayFolder: 07 Lectura
+		lineageTag: b39be4e0-49be-5549-831c-ba6aac78bd87
+
+	measure 'Ajustes del período' = IF(ISCROSSFILTERED(DimCliente) || ISCROSSFILTERED(DimProducto) || ISCROSSFILTERED(DimDocumento) || ISCROSSFILTERED(DimVendedor) || ISCROSSFILTERED(DimZonaComercial) || ISCROSSFILTERED(DimRegionAtencion),BLANK(),COALESCE([Ajustes de cierre],0))
+		formatString: "S/ "#,0.00;("S/ "#,0.00);"S/ "0.00
+		displayFolder: 07 Lectura
+		lineageTag: b58ba375-75d7-5ec6-b265-f67ac653b5d2
+
+	measure 'Ritmo necesario' =
+			VAR restantes=[Días hábiles restantes]
+			RETURN SWITCH(TRUE(),ISBLANK([Faltante a meta]),"Sin meta",restantes=0,"Sin días hábiles",FORMAT([Faltante por día hábil],"""S/ ""#,0","es-PE"))
+		displayFolder: 07 Lectura
+		lineageTag: 5a13cde6-605f-52db-944a-8af475b561b9
+
 	column DocumentoKey
 		dataType: string
 		isHidden

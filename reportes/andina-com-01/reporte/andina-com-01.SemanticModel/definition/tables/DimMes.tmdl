@@ -25,9 +25,27 @@ table DimMes
 		summarizeBy: none
 		sourceColumn: Etiqueta
 
+	column Periodo
+		dataType: string
+		lineageTag: 22a80eba-871b-59f9-bb13-9180376c64d6
+		summarizeBy: none
+		sourceColumn: Periodo
+
+	column EnSelector
+		dataType: int64
+		lineageTag: 7e22f604-24b5-55d9-88ea-eb2586957a7d
+		summarizeBy: none
+		sourceColumn: EnSelector
+
+	column Cerrado12
+		dataType: int64
+		lineageTag: ca4138d9-17d0-5603-8fb7-4dcc3639eb43
+		summarizeBy: none
+		sourceColumn: Cerrado12
+
 	partition DimMes = m
 		mode: import
-		source = Table.TransformColumnTypes(Stage[DimMes],{{"MesKey", Int64.Type}, {"Anio", Int64.Type}, {"Mes", Int64.Type}, {"Etiqueta", type text}},"en-US")
+		source = Table.TransformColumnTypes(Stage[DimMes],{{"MesKey", Int64.Type}, {"Anio", Int64.Type}, {"Mes", Int64.Type}, {"Etiqueta", type text}, {"Periodo", type text}, {"EnSelector", Int64.Type}, {"Cerrado12", Int64.Type}},"en-US")
 
 	annotation PBI_ResultType = Table
 

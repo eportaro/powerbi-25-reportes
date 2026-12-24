@@ -4,10 +4,10 @@
   "position": {
     "x": 856,
     "y": 912,
-    "z": 40000,
+    "z": 41000,
     "height": 420,
     "width": 560,
-    "tabOrder": 40000
+    "tabOrder": 41000
   },
   "visual": {
     "visualType": "textbox",
@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Saldo pendiente al corte. Cada línea queda en un solo grupo por su restricción principal.",
+                    "value": "Saldo al corte, sea cual sea el mes elegido. Cada línea queda en un solo grupo, por su restricción principal.",
                     "textStyle": {
                       "fontSize": "8.5pt",
                       "color": "#667789"

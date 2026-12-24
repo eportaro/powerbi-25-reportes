@@ -4,10 +4,10 @@
   "position": {
     "x": 24,
     "y": 560,
-    "z": 31000,
+    "z": 32000,
     "height": 340,
     "width": 820,
-    "tabOrder": 31000
+    "tabOrder": 32000
   },
   "visual": {
     "visualType": "textbox",
@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Octubre va aparte: solo del 1 al 7. Este gráfico no responde al filtro de período.",
+                    "value": "Meses completos anteriores al mes en curso. Este gráfico no responde al filtro de mes.",
                     "textStyle": {
                       "fontSize": "8.5pt",
                       "color": "#667789"

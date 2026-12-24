@@ -36,6 +36,136 @@
       "source": "periodo",
       "target": "tendencia",
       "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "periodo_mostrado",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "corte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "lectura_cumplimiento",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "lectura_esperado",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "senal_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "senal_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "senal_2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "senal_3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_venta_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_cumplimiento_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_cumplimiento_ctx0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_gap_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_gap_ctx0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_gap_ctx1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_yoy_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_yoy_ctx0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_pending_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "kpi_pending_ctx0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "zonas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "puente",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "puente_ajustes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "puente_oficial",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "pendiente_grupos",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "pendiente_facturable",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "pendiente_picking",
+      "type": "NoFilter"
+    },
+    {
+      "source": "tendencia",
+      "target": "vencidos_valor",
+      "type": "NoFilter"
     }
   ]
 }

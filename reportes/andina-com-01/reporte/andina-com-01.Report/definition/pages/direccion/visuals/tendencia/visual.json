@@ -4,10 +4,10 @@
   "position": {
     "x": 36,
     "y": 612,
-    "z": 32000,
+    "z": 33000,
     "height": 280,
     "width": 796,
-    "tabOrder": 32000
+    "tabOrder": 33000
   },
   "visual": {
     "visualType": "lineChart",
@@ -317,7 +317,7 @@
                 "Entity": "DimMes"
               }
             },
-            "Property": "MesKey"
+            "Property": "Cerrado12"
           }
         },
         "type": "Categorical",
@@ -342,7 +342,7 @@
                             "Source": "d"
                           }
                         },
-                        "Property": "MesKey"
+                        "Property": "Cerrado12"
                       }
                     }
                   ],
@@ -350,84 +350,7 @@
                     [
                       {
                         "Literal": {
-                          "Value": "202510L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202511L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202512L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202601L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202602L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202603L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202604L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202605L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202606L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202607L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202608L"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202609L"
+                          "Value": "1L"
                         }
                       }
                     ]

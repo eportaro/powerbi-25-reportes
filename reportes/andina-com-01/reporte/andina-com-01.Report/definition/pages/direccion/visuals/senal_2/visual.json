@@ -4,10 +4,10 @@
   "position": {
     "x": 872,
     "y": 302,
-    "z": 13000,
+    "z": 14000,
     "height": 72,
     "width": 256,
-    "tabOrder": 13000
+    "tabOrder": 14000
   },
   "visual": {
     "visualType": "card",
@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Faltante por día hábil"
+                  "Property": "Ritmo necesario"
                 }
               },
-              "queryRef": "FactVentaLinea.Faltante por día hábil",
-              "nativeQueryRef": "Faltante por día hábil",
+              "queryRef": "FactVentaLinea.Ritmo necesario",
+              "nativeQueryRef": "Ritmo necesario",
               "active": true,
               "displayName": "Venta diaria necesaria"
             }
@@ -175,63 +175,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "andina_mes_corte",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "DimMes"
-              }
-            },
-            "Property": "MesKey"
-          }
-        },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "d",
-              "Entity": "DimMes",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "d"
-                          }
-                        },
-                        "Property": "MesKey"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202610L"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        "howCreated": "User"
-      }
-    ]
   }
 }

@@ -4,10 +4,10 @@
   "position": {
     "x": 24,
     "y": 80,
-    "z": 4000,
+    "z": 5000,
     "height": 96,
     "width": 860,
-    "tabOrder": 4000
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "RENDIMIENTO COMERCIAL · OCTUBRE 2026",
+                    "value": "RENDIMIENTO COMERCIAL",
                     "textStyle": {
                       "fontSize": "8pt",
                       "color": "#087C83",

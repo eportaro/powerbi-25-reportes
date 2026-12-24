@@ -4,10 +4,10 @@
   "position": {
     "x": 1085,
     "y": 270,
-    "z": 18000,
+    "z": 19000,
     "height": 58,
     "width": 323,
-    "tabOrder": 18000
+    "tabOrder": 19000
   },
   "visual": {
     "visualType": "card",
@@ -29,7 +29,7 @@
               "queryRef": "FactVentaLinea.Facturable este mes",
               "nativeQueryRef": "Facturable este mes",
               "active": true,
-              "displayName": "facturable este mes"
+              "displayName": "facturable del mes en curso"
             }
           ]
         }
@@ -175,63 +175,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "andina_mes_corte",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "DimMes"
-              }
-            },
-            "Property": "MesKey"
-          }
-        },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "d",
-              "Entity": "DimMes",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "d"
-                          }
-                        },
-                        "Property": "MesKey"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202610L"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        "howCreated": "User"
-      }
-    ]
   }
 }

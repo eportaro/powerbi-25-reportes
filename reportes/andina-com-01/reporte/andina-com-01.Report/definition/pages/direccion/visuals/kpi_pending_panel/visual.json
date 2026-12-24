@@ -4,10 +4,10 @@
   "position": {
     "x": 1148,
     "y": 398,
-    "z": 28000,
+    "z": 29000,
     "height": 150,
     "width": 268,
-    "tabOrder": 28000
+    "tabOrder": 29000
   },
   "visual": {
     "visualType": "textbox",
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "PENDIENTE CONFIRMADO",
+                    "value": "PENDIENTE AL CORTE",
                     "textStyle": {
                       "fontSize": "8pt",
                       "color": "#667789",

@@ -4,10 +4,10 @@
   "position": {
     "x": 24,
     "y": 348,
-    "z": 19000,
+    "z": 20000,
     "height": 300,
     "width": 1392,
-    "tabOrder": 19000
+    "tabOrder": 20000
   },
   "visual": {
     "visualType": "textbox",
@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Selecciona una barra o una zona para filtrar el detalle.",
+                    "value": "Selecciona una barra o una zona para filtrar el detalle. “Sin vendedor” reúne la venta que entra sin un vendedor asignado, por ejemplo web y WhatsApp.",
                     "textStyle": {
                       "fontSize": "8.5pt",
                       "color": "#667789"

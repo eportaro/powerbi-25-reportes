@@ -13,8 +13,11 @@ expression SqlDatabase = "SBO_ANDINA_SIM" meta [IsParameterQuery=true,Type="Text
 
 	annotation PBI_ResultType = Text
 
-expression Cutoff = #datetime(2026,10,7,23,59,59)
+expression Cutoff = #datetime(2026,10,7,23,59,59) meta [IsParameterQuery=true,Type="DateTime",IsParameterQueryRequired=true]
 	lineageTag: 876e25ec-8a3c-5ed7-97a1-846e7068a733
+
+expression Extraction = #datetime(2026,10,8,7,0,0) meta [IsParameterQuery=true,Type="DateTime",IsParameterQueryRequired=true]
+	lineageTag: 371ca70f-20b4-5429-8481-fb3e7441f52a
 
 expression Holidays = {#date(2024,1,1),#date(2024,3,28),#date(2024,3,29),#date(2024,5,1),#date(2024,6,7),#date(2024,6,29),#date(2024,7,23),#date(2024,7,28),#date(2024,7,29),#date(2024,8,6),#date(2024,8,30),#date(2024,10,8),#date(2024,11,1),#date(2024,12,8),#date(2024,12,9),#date(2024,12,25),#date(2025,1,1),#date(2025,4,17),#date(2025,4,18),#date(2025,5,1),#date(2025,6,7),#date(2025,6,29),#date(2025,7,23),#date(2025,7,28),#date(2025,7,29),#date(2025,8,6),#date(2025,8,30),#date(2025,10,8),#date(2025,11,1),#date(2025,12,8),#date(2025,12,9),#date(2025,12,25),#date(2026,1,1),#date(2026,4,2),#date(2026,4,3),#date(2026,5,1),#date(2026,6,7),#date(2026,6,29),#date(2026,7,23),#date(2026,7,28),#date(2026,7,29),#date(2026,8,6),#date(2026,8,30),#date(2026,10,8),#date(2026,11,1),#date(2026,12,8),#date(2026,12,9),#date(2026,12,25)}
 	lineageTag: b3e3098e-b03e-5b0e-b8b7-ae511690ec26
@@ -82,6 +85,7 @@ expression Stage =
 		    MK = (d as date) as number => Date.Year(d)*100+Date.Month(d),
 		    FK = (d as date) as number => MK(d)*100+Date.Day(d),
 		    CutDate = Date.From(Cutoff),
+		    SnapshotKey = "snapshot-"&DateTime.ToText(Extraction,[Format="yyyyMMdd'T'HHmmss"]),
 		    HistMeta = Table.SelectRows(Manual[Metas],each [EsOriginal]=1),
 		    ZoneMap = Record.FromList(HistMeta[ZonaKey],List.Transform(Table.ToRecords(HistMeta),each Text.From([MesKey])&":"&Text.From([VendedorKey]))),
 		    PortfolioMap = Record.FromList(List.Transform(Table.Group(Manual[Cartera],{"ClienteKey"},{{"Events",each Table.Sort(_,{"Fecha",Order.Ascending})}})[Events],each Table.ToRecords(_)),
@@ -174,7 +178,7 @@ expression Stage =
 		              else if [FlagCondiciones]=1 or (complete and other) then 5 else 6,Int64.Type)
 		        in add}}),
 		    PendingAll = Table.Combine(CompleteGroups[All]),
-		    PendingKeys = Table.AddColumn(Table.AddColumn(Table.AddColumn(PendingAll,"CorteKey",each "snapshot-20261008T070000",type text),"ClienteKey",each [CardCode],type text),"ProductoKey",each if [ItemCode]=null or [ItemCode]="" then "SERVICIO" else [ItemCode],type text),
+		    PendingKeys = Table.AddColumn(Table.AddColumn(Table.AddColumn(PendingAll,"CorteKey",each SnapshotKey,type text),"ClienteKey",each [CardCode],type text),"ProductoKey",each if [ItemCode]=null or [ItemCode]="" then "SERVICIO" else [ItemCode],type text),
 		    PendingNet = Table.AddColumn(Table.AddColumn(PendingKeys,"SaldoPEN",each Currency.From([LineTotal]*[OpenQty]/[Quantity]*(1-[DiscPrcnt]/100),null,RoundingMode.AwayFromZero),Currency.Type),"CantidadAbierta",each [OpenQty],type number),
 		    PendingFinal = Table.SelectColumns(PendingNet,List.Combine({{"CorteKey","Etapa","DocEntry","LineNum","OrderEntry","ClienteKey","ProductoKey","VendedorKey","ZonaKey","RegionKey","GrupoKey","SaldoPEN","CantidadAbierta","ShipDate","FechaPedido","FuenteAtribucion","Price","WhsCode","FirstArrival"},FlagNames})),
 		    Adjust = Table.AddColumn(Table.SelectRows(Manual[Cierre],each [ImportePEN]<>0),"AjusteKey",each Text.From([MesKey])&":ajuste-cierre",type text),
@@ -184,10 +188,16 @@ expression Stage =
 		    AggKeys = Table.Distinct(Table.Combine({Table.SelectColumns(SaleAgg,{"MesKey","VendedorKey","ZonaKey"}),Table.SelectColumns(MetaAgg,{"MesKey","VendedorKey","ZonaKey"})})),
 		    AggJoined = Table.ExpandTableColumn(Table.NestedJoin(AggKeys,{"MesKey","VendedorKey","ZonaKey"},SaleAgg,{"MesKey","VendedorKey","ZonaKey"},"Sale",JoinKind.LeftOuter),"Sale",{"VentaPEN"}),
 		    AggMeta = Table.ExpandTableColumn(Table.NestedJoin(AggJoined,{"MesKey","VendedorKey","ZonaKey"},MetaAgg,{"MesKey","VendedorKey","ZonaKey"},"Meta",JoinKind.LeftOuter),"Meta",{"MetaVigentePEN","MetaOriginalPEN"}),
-		    AggFinal = Table.AddColumn(AggMeta,"CorteKey",each "snapshot-20261008T070000",type text),
-		    DateList = List.Dates(#date(2024,1,1),Duration.Days(#date(2027,1,1)-#date(2024,1,1)),#duration(1,0,0,0)),
+		    AggFinal = Table.AddColumn(AggMeta,"CorteKey",each SnapshotKey,type text),
+		    DateList = List.Dates(#date(2024,1,1),Duration.Days(#date(Date.Year(CutDate)+1,1,1)-#date(2024,1,1)),#duration(1,0,0,0)),
 		    Dates = Table.FromRecords(List.Transform(DateList,each [FechaKey=FK(_),Fecha=_,MesKey=MK(_),Anio=Date.Year(_),Mes=Date.Month(_),Habil=if Date.DayOfWeek(_,Day.Monday)<5 and not List.Contains(Holidays,_) then 1 else 0,Disponible=if _<=CutDate then 1 else 0])),
-		    Months = Table.Distinct(Table.SelectColumns(Table.AddColumn(Dates,"Etiqueta",each Date.ToText([Fecha],[Format="yyyy-MM"])),{"MesKey","Anio","Mes","Etiqueta"})),
+		    MonthBase = Table.Distinct(Table.SelectColumns(Table.AddColumn(Dates,"Etiqueta",each Date.ToText([Fecha],[Format="yyyy-MM"])),{"MesKey","Anio","Mes","Etiqueta"})),
+		    CutMonth = MK(CutDate),
+		    FirstClosed = MK(Date.AddMonths(CutDate,-12)),
+		    FirstMonth = List.Min(MonthBase[MesKey]),
+		    MonthName = Table.AddColumn(MonthBase,"Periodo",each if [MesKey]=CutMonth then "Mes en curso" else [Etiqueta],type text),
+		    MonthPick = Table.AddColumn(MonthName,"EnSelector",each if [MesKey]<=CutMonth and [MesKey]-100>=FirstMonth then 1 else 0,Int64.Type),
+		    Months = Table.AddColumn(MonthPick,"Cerrado12",each if [MesKey]>=FirstClosed and [MesKey]<CutMonth then 1 else 0,Int64.Type),
 		    Security = (data as table,keys as list) as table => Table.Group(data,keys,{
 		        {"AccesoVendedores",each "|" & Text.Combine(List.Transform(List.Sort(List.Distinct([VendedorKey])),each Text.From(_)),"|") & "|",type text},
 		        {"AccesoZonas",each "|" & Text.Combine(List.Sort(List.Distinct(List.Combine({[ZonaKey],Table.SelectRows(_,each [ZonaKey]="Cuentas corporativas")[RegionKey]}))),"|") & "|",type text}}),
@@ -202,7 +212,7 @@ expression Stage =
 		    DocumentAccess = Security(SalesFinal,{"DocumentoKey"}),
 		    Documents = Table.ExpandTableColumn(Table.NestedJoin(DocumentRows,{"DocumentoKey"},DocumentAccess,{"DocumentoKey"},"Access",JoinKind.LeftOuter),"Access",{"AccesoVendedores","AccesoZonas"}),
 		    Groups = #table({"GrupoKey","Nombre"},{{1,"Entrega fuera de este mes"},{2,"Vencidos más de 60 días"},{3,"Sin stock y sin compra en camino"},{4,"Depende de llegada"},{5,"Otras condiciones"},{6,"Facturable este mes"}}),
-		    Cuts = #table({"CorteKey","DatosHasta","Extraccion"},{{"snapshot-20261008T070000",CutDate,#datetime(2026,10,8,7,0,0)}}),
+		    Cuts = #table({"CorteKey","DatosHasta","Extraccion"},{{SnapshotKey,CutDate,Extraction}}),
 		    Zones = #table({"ZonaKey","Nombre"},List.Transform({"Lima","Arequipa","Trujillo","Cuentas corporativas","Sin zona asignada"},each {_,_})),
 		    Regions = #table({"RegionKey","Nombre"},List.Transform({"Lima","Arequipa","Trujillo","Desconocida"},each {_,_})),
 		    WooGuard = if Table.RowCount(Manual[Woo])=0 then error "Export Woo vacío" else SalesFinal

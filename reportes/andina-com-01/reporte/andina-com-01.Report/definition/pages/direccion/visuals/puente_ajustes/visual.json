@@ -4,10 +4,10 @@
   "position": {
     "x": 592,
     "y": 972,
-    "z": 38000,
+    "z": 39000,
     "height": 110,
     "width": 240,
-    "tabOrder": 38000
+    "tabOrder": 39000
   },
   "visual": {
     "visualType": "card",
@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Ajustes de cierre"
+                  "Property": "Ajustes del período"
                 }
               },
-              "queryRef": "FactVentaLinea.Ajustes de cierre",
-              "nativeQueryRef": "Ajustes de cierre",
+              "queryRef": "FactVentaLinea.Ajustes del período",
+              "nativeQueryRef": "Ajustes del período",
               "active": true,
               "displayName": "Ajustes de cierre"
             }
@@ -175,63 +175,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "andina_mes_corte",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "DimMes"
-              }
-            },
-            "Property": "MesKey"
-          }
-        },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "d",
-              "Entity": "DimMes",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "d"
-                          }
-                        },
-                        "Property": "MesKey"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "202610L"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        "howCreated": "User"
-      }
-    ]
   }
 }

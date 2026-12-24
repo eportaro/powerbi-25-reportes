@@ -4,10 +4,10 @@
   "position": {
     "x": 24,
     "y": 660,
-    "z": 21000,
+    "z": 22000,
     "height": 340,
     "width": 1392,
-    "tabOrder": 21000
+    "tabOrder": 22000
   },
   "visual": {
     "visualType": "textbox",
@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Avance en ámbar = Revisar. “Pendiente” es saldo confirmado, no venta; se filtra al corte vigente.",
+                    "value": "Avance en ámbar = Revisar. “Pendiente” es saldo confirmado al corte, no venta; no cambia con el mes.",
                     "textStyle": {
                       "fontSize": "8.5pt",
                       "color": "#667789"

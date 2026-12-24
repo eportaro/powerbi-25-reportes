@@ -25,7 +25,7 @@ El reporte fija una definición de venta —la oficial es la facturada, neta de 
 1. **Requerimiento y alcance.** Se aclaró qué es una venta, qué cifra manda en el comité y qué decisiones apoya el reporte, antes de tocar datos.
 2. **Fuentes.** Cada indicador se trazó hasta el campo de origen. Los datos simulados se cargan de forma reproducible, sin datos de clientes reales.
 3. **Modelo dimensional.** Cinco tablas de hechos, diez dimensiones y 23 relaciones, sin uniones entre hechos.
-4. **Modelo semántico y DAX.** 33 medidas ordenadas en seis carpetas y seguridad por filas con seis roles de demostración.
+4. **Modelo semántico y DAX.** 37 medidas ordenadas en siete carpetas y seguridad por filas con seis roles de demostración.
 5. **Calidad.** Cinco controles pasan antes de mostrar nada: cuadre, modelo, reglas críticas, filtros y permisos.
 6. **Visual.** Dos páginas con la secuencia resultado, comparación, explicación y acción: Dirección y Zona y vendedor.
 
@@ -97,7 +97,7 @@ The report fixes one definition of sales — the official figure is invoiced rev
 1. **Requirements and scope.** We settled what counts as a sale, which number rules in the committee and which decisions the report supports, before touching any data.
 2. **Sources.** Each metric was traced back to its source field. The simulated data loads reproducibly, with no real customer data.
 3. **Dimensional model.** Five fact tables, ten dimensions and 23 relationships, with no fact-to-fact joins.
-4. **Semantic model and DAX.** 33 measures organised in six folders and row-level security with six demo roles.
+4. **Semantic model and DAX.** 37 measures organised in seven folders and row-level security with six demo roles.
 5. **Quality.** Five checks pass before anything is shown: reconciliation, model, critical rules, filters and permissions.
 6. **Visuals.** Two pages following the sequence result, comparison, explanation and action: Executive view and Region and salesperson.
 

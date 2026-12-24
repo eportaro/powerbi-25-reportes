@@ -4,10 +4,10 @@
   "position": {
     "x": 24,
     "y": 912,
-    "z": 36000,
+    "z": 37000,
     "height": 320,
     "width": 820,
-    "tabOrder": 36000
+    "tabOrder": 37000
   },
   "visual": {
     "visualType": "textbox",
@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Facturación, devoluciones y descuentos por nota del período; los ajustes de cierre se suman aparte.",
+                    "value": "Facturación, devoluciones y descuentos por nota del mes elegido; los ajustes de cierre se suman aparte.",
                     "textStyle": {
                       "fontSize": "8.5pt",
                       "color": "#667789"
