@@ -44,7 +44,8 @@ física homogénea ni demanda satisfecha. Cada indicador usa el contexto filtrad
 Claves únicas, enlaces válidos, conversión de unidades, saldo y recepciones conciliados.
 Duplicados idénticos de export se deduplican sin multiplicar importes; duplicados contradictorios,
 costo ausente, recepción superior a pedido o nueva clave sin correspondencia requieren revisión.
-No se silencian inconsistencias. Datos RAW y modelo preparado se conservan por separado.
+No se silencian inconsistencias. SKU-099 (7 unidades en LIM, S/ 84,00) no tiene registro en el
+maestro: queda fuera de los totales y la página lo avisa. Datos RAW y modelo preparado se conservan por separado.
 
 Referencias sin filtros: saldo 6.017; reserva 632; bloqueo 19; neto 5.366; prometible 5.370;
 faltante 4; valor S/ 498.073,27; dos combinaciones bajo mínimo; compra pendiente 1.189;
@@ -53,8 +54,10 @@ atrasada 338. Comprobación previa: 1.412 controles RAW/modelo/DAX, incluidos co
 ## Uso y límites
 
 Comenzar por el resultado, comparar neto y prometible, revisar alertas y bajar al detalle
-artículo/almacén o pedido/línea. Compras pendientes no eliminan alertas ni aumentan stock actual.
-Si una tarjeta muestra «En blanco», no hay filas elegibles en ese contexto; no equivale a
+artículo/almacén o pedido/línea. Compras pendientes no eliminan alertas ni aumentan stock actual;
+la tabla de alertas muestra cuánto hay por recibir y cuánto está atrasado de cada combinación.
+«Vence al corte» y «Fecha por confirmar» muestran 0 cuando no hay líneas. Si otra tarjeta
+muestra «En blanco», no hay filas elegibles en ese contexto; no equivale a
 error de carga ni permite inventar datos para completar la visual.
 
 Solo un corte. Sin histórico de demanda validado para rotación anual, cobertura o pronósticos.

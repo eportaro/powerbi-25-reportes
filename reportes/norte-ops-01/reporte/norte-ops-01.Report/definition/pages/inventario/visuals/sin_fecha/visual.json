@@ -23,11 +23,11 @@
                       "Entity": "FactCompra"
                     }
                   },
-                  "Property": "Compra pendiente"
+                  "Property": "Compra sin fecha"
                 }
               },
-              "queryRef": "FactCompra.Compra pendiente",
-              "nativeQueryRef": "Compra pendiente",
+              "queryRef": "FactCompra.Compra sin fecha",
+              "nativeQueryRef": "Compra sin fecha",
               "active": true
             }
           ]
@@ -166,63 +166,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "norte_fecha_por_confirmar_flag",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "FactCompra"
-              }
-            },
-            "Property": "fecha_por_confirmar_flag"
-          }
-        },
-        "type": "Categorical",
-        "howCreated": "User",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "f",
-              "Entity": "FactCompra",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "f"
-                          }
-                        },
-                        "Property": "fecha_por_confirmar_flag"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "1L"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      }
-    ]
   }
 }

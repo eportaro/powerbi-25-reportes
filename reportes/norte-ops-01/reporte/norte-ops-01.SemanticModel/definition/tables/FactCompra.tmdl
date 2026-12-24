@@ -25,6 +25,18 @@ table FactCompra
 		displayFolder: Abastecimiento
 		lineageTag: 353e27ad-b966-5880-a500-c604bbe5f1ae
 
+	/// Pendiente confirmado con fecha prometida igual al corte del modelo. Sin líneas elegibles muestra 0.
+	measure 'Compra que vence al corte' = COALESCE ( SUMX ( FILTER ( FactCompra, FactCompra[fecha_prometida] = FactCompra[fecha_corte] ), FactCompra[pendiente_base] ), 0 )
+		formatString: #,0
+		displayFolder: Abastecimiento
+		lineageTag: 24048211-645b-588b-acba-ea07a7447c9f
+
+	/// Pendiente confirmado sin fecha prometida. Sin líneas elegibles muestra 0.
+	measure 'Compra sin fecha' = COALESCE ( SUMX ( FactCompra, FactCompra[pendiente_base] * FactCompra[fecha_por_confirmar_flag] ), 0 )
+		formatString: #,0
+		displayFolder: Abastecimiento
+		lineageTag: 42e187e3-fca6-594b-8ba3-e5534544a6cc
+
 	column pedido_compra
 		dataType: string
 		isHidden

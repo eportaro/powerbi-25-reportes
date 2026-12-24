@@ -91,6 +91,18 @@ table FactInventario
 		displayFolder: Revisión
 		lineageTag: f38ccb8c-d3b3-5f52-8fa7-f385281f47ca
 
+	/// Compra confirmada por recibir de los SKU/almacén en alerta; 0 si no hay compra y BLANK fuera de alerta. No quita la alerta.
+	measure 'Pendiente en alerta' = SUMX ( SUMMARIZE ( FILTER ( FactInventario, FactInventario[alerta_flag] = 1 ), DimArticulo[sku], DimAlmacen[almacen] ), COALESCE ( [Compra pendiente], 0 ) )
+		formatString: #,0
+		displayFolder: Abastecimiento
+		lineageTag: 7eed549b-13c1-55f8-9383-6e6555edf48a
+
+	/// Parte de Pendiente en alerta con fecha prometida anterior al corte.
+	measure 'Atrasado en alerta' = SUMX ( SUMMARIZE ( FILTER ( FactInventario, FactInventario[alerta_flag] = 1 ), DimArticulo[sku], DimAlmacen[almacen] ), COALESCE ( [Compra atrasada], 0 ) )
+		formatString: #,0
+		displayFolder: Abastecimiento
+		lineageTag: 5aa1be67-311a-5464-be38-311b68b0f812
+
 	column sku
 		dataType: string
 		isHidden

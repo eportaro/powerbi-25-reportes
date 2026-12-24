@@ -9,6 +9,7 @@ Una página al corte 30/09/2026. Seleccionar almacén y familia; comenzar por st
 | Disponible prometible | Máximo de saldo menos reserva activa menos bloqueo abierto y cero por combinación |
 | Alertas | Combinaciones con prometible estrictamente menor al mínimo vigente; igualdad no alerta |
 | Compra pendiente | Solo compras confirmadas, cantidad pedida menos recepciones contabilizadas al corte |
+| Pendiente y Atrasado en alertas | Compra por recibir de cada combinación en alerta y qué parte ya venció; 0 indica que no hay compra en camino |
 | Valor por familia | Dónde está concentrado el valor contable del stock |
 | Detalle | SKU/almacén, reservas, bloqueos, neto, faltante, mínimo, pendiente y atraso para diagnosticar la señal |
 | Prioridad | Faltante → sin disponible → bajo mínimo → normal; desempate por valor del faltante y códigos; solo detalle único |
