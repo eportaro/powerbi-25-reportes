@@ -34,6 +34,10 @@ mes, centro y ventana con un cálculo independiente desde las fuentes RAW. La co
 el parámetro DataFolder y excluye cachés. La imagen incluida es el render PNG del PDF exportado desde Power BI Desktop; el PDF original va al lado.
 Se publica el proyecto descargable; no es un enlace interactivo del servicio Power BI.
 
+La revisión del 24/12/2026 muestra las excepciones con su nombre en vez del código interno,
+baja y agranda los títulos que salían cortados y pasa los textos a tuteo. Las cifras y las
+31 medidas no cambian. Aún no se abrió en Desktop: el PDF y el PNG son anteriores.
+
 ## PDF e imagen
 
 - [PDF original de Power BI Desktop](capturas/altamar-fin-01-desktop.pdf)

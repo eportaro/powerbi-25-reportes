@@ -2,7 +2,7 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "mes_label",
   "position": {
-    "x": 951.60824917253672,
+    "x": 951.6082491725367,
     "y": 52.142917762878724,
     "z": 5000,
     "height": 33.892896545871174,
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Mes (uno)",
+                    "value": "Mes (Todas = último mes)",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontFamily": "Segoe UI",

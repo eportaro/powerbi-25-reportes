@@ -23,11 +23,11 @@
                       "Entity": "ControlExcepcion"
                     }
                   },
-                  "Property": "tipo"
+                  "Property": "excepcion"
                 }
               },
-              "queryRef": "ControlExcepcion.tipo",
-              "nativeQueryRef": "tipo",
+              "queryRef": "ControlExcepcion.excepcion",
+              "nativeQueryRef": "excepcion",
               "displayName": "Tipo de excepción",
               "active": true
             },
@@ -173,7 +173,7 @@
             }
           },
           "selector": {
-            "metadata": "ControlExcepcion.tipo"
+            "metadata": "ControlExcepcion.excepcion"
           }
         },
         {
@@ -211,7 +211,7 @@
             "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "4D"
+                  "Value": "1D"
                 }
               }
             }

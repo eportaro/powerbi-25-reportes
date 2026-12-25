@@ -115,11 +115,11 @@
     },
     "modelo": {
       "es": [
-        "8 tablas, 15 relaciones, 17 DAX",
+        "8 tablas, 15 relaciones, 18 DAX",
         "Asignación histórica; persona y mes como grano de dotación"
       ],
       "en": [
-        "8 tables, 15 relationships, 17 DAX measures",
+        "8 tables, 15 relationships, 18 DAX measures",
         "Historical assignment; person and month headcount grain"
       ]
     },

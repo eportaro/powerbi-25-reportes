@@ -99,8 +99,8 @@
     },
     {
       "path": "datos/fuentes/excel/politicas_reposicion.xlsx",
-      "sha256": "993ba7591046120d4d36edfa66f25c087a3df0c25dada379ec1bc92e70d516a1",
-      "bytes": 6293
+      "sha256": "2357fec2b8591d174b66be4fc02bfa985f7c2b0954f8e3e2a044aad38c14c978",
+      "bytes": 6290
     },
     {
       "path": "datos/modelo/DimAlmacen.csv",
@@ -129,23 +129,23 @@
     },
     {
       "path": "documentacion/guia-uso.md",
-      "sha256": "a40b2ae815ceaa5a892b27c7301d36c2fbba74fc2fd6c2178d846a1222b9fea9",
-      "bytes": 1666
+      "sha256": "e98126a8c8d1cf327311f2c40ad8604ba2d661226e8fe0d0fc0b33982005cd85",
+      "bytes": 1817
     },
     {
       "path": "documentacion/reglas-negocio.md",
-      "sha256": "45ec662e98ff8aa2662e17155be85e1c8b35c3b7cceea3e3d5bfb6dfe6dabd21",
-      "bytes": 4415
+      "sha256": "54417dffdbbec8d4ec2c9173ce6ced3338aef4c23a2d5ef85915ec18e492406d",
+      "bytes": 4715
     },
     {
       "path": "ficha-galeria.json",
-      "sha256": "0e67baf33ecf5db795eb3b2079a5c92895cd85f3c88d119b1afd7dbced804d94",
-      "bytes": 7622
+      "sha256": "81c64cd203de8eb3e91405a1db954eacc3d8633ad0978892a9d8b8eeb46fc7d3",
+      "bytes": 7758
     },
     {
       "path": "README.md",
-      "sha256": "c89eb92a7745c837fbdde27964c23c99bd25cb6c1966f9e1bc3465dd7c5a2c19",
-      "bytes": 2793
+      "sha256": "59585364b78af74a078bb2bdf55e05ad5565cf9b86f123665af3378489135b6d",
+      "bytes": 3422
     },
     {
       "path": "reporte/norte-ops-01-v2.pbip",
@@ -174,8 +174,8 @@
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/alertas_detalle/visual.json",
-      "sha256": "475e5bbfa72dc5a3d472330a6d137fe9027669eb27aee04277cecef6fc672270",
-      "bytes": 8511
+      "sha256": "5e57789eb04ff8208b710c73988fef885726a4501f2f7126728f9fb550fd8e03",
+      "bytes": 9581
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/alertas_label/visual.json",
@@ -294,7 +294,7 @@
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/compras_detalle/visual.json",
-      "sha256": "20b6321378bc10e8c3bc8f856d1d70e48eabbf52b7ed24a61676c727274e0c54",
+      "sha256": "1963dd5954de2acea39593c7d8c58337412a346b567595d0944ad910cf0471eb",
       "bytes": 6457
     },
     {
@@ -309,8 +309,8 @@
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/detalle_sub/visual.json",
-      "sha256": "efd3f1097468013d26f841ebfc8a9813b5855ef97923ff9d0584e6befb9acc23",
-      "bytes": 2428
+      "sha256": "bbdfbc6cb737c572ce79b7ca73e593ea30c1466e30ee556320ac97db507b61f3",
+      "bytes": 2486
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/detalle_title/visual.json",
@@ -384,8 +384,8 @@
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/prioridad_sub/visual.json",
-      "sha256": "eec34857a820f9b86b38f201f29ee1b39183051fd39f1c4b67c222d0c20a0ecb",
-      "bytes": 2427
+      "sha256": "dd07a2a42e5dc5147b39bd3a4149c1f7deeb634dc468faf8ad081ccca77feeab",
+      "bytes": 2461
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/prioridad_title/visual.json",
@@ -414,8 +414,8 @@
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/sin_fecha/visual.json",
-      "sha256": "bd8686007a7bea0fedc52bf59984f1e6d13ca6e6f3040af6aef6ae86c4b65e22",
-      "bytes": 5270
+      "sha256": "1844e76960e3a490ffd8fc267feda76a47cf66f9bff62b07131e557156ad55f7",
+      "bytes": 3799
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/sin_fecha_label/visual.json",
@@ -459,8 +459,8 @@
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/vence_hoy/visual.json",
-      "sha256": "98ed0e3cec667e032f2fde5c2ff73c27eb933207553964a325331e8b4a8e1989",
-      "bytes": 5269
+      "sha256": "ede79a62d82c5e4ff228eab71cb0ca99e465d121b77b354e12a6b122a8eaaad1",
+      "bytes": 3825
     },
     {
       "path": "reporte/norte-ops-01.Report/definition/pages/inventario/visuals/vence_hoy_label/visual.json",
@@ -544,13 +544,13 @@
     },
     {
       "path": "reporte/norte-ops-01.SemanticModel/definition/tables/FactCompra.tmdl",
-      "sha256": "eb5a1a6fd5f027ce7e9e35111a0f23ec6183b8a48a0143d0008426471bf611ed",
-      "bytes": 4790
+      "sha256": "4d0a9c71af8d0dab5416287e49caed0fb7abe3e500c68b38e7cc349f97fa3f70",
+      "bytes": 5498
     },
     {
       "path": "reporte/norte-ops-01.SemanticModel/definition/tables/FactInventario.tmdl",
-      "sha256": "27d5aa897a500b8cc1c5239f0c1c79703342cde8340064865de974ca802dcce0",
-      "bytes": 10079
+      "sha256": "99f5387a8709e0fd8fbaf43dcddfc680743a83ba06a4e755420786fa8afc37f8",
+      "bytes": 10880
     },
     {
       "path": "reporte/norte-ops-01.SemanticModel/definition.pbism",

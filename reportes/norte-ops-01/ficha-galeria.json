@@ -85,8 +85,8 @@
         "en": "Semantic model"
       },
       "texto": {
-        "es": "19 medidas DAX con descripciones, carpetas y filtros de almacén/familia.",
-        "en": "19 DAX measures with descriptions, folders and warehouse/family filters."
+        "es": "23 medidas DAX con descripciones, carpetas y filtros de almacén/familia.",
+        "en": "23 DAX measures with descriptions, folders and warehouse/family filters."
       }
     },
     {
@@ -128,25 +128,25 @@
         "Inventario: artículo + almacén + corte; 36 combinaciones",
         "Compras: pedido + línea + corte; 29 líneas",
         "DimArticulo, DimAlmacen y DimCorte compartidas",
-        "5 tablas, 6 relaciones, 19 medidas DAX"
+        "5 tablas, 6 relaciones, 23 medidas DAX"
       ],
       "en": [
         "Inventory: item + warehouse + cutoff; 36 combinations",
         "Purchases: order + line + cutoff; 29 lines",
         "Shared DimArticulo, DimAlmacen and DimCorte",
-        "5 tables, 6 relationships, 19 DAX measures"
+        "5 tables, 6 relationships, 23 DAX measures"
       ]
     },
     "calidad": {
       "es": [
         "552 controles RAW/modelo",
-        "855 comparaciones DAX en 45 contextos",
+        "855 comparaciones DAX en 45 contextos (19 medidas originales)",
         "5 recuentos de tabla",
         "Apertura, actualización, guardado y filtros confirmados en Desktop"
       ],
       "en": [
         "552 RAW/model checks",
-        "855 DAX comparisons across 45 contexts",
+        "855 DAX comparisons across 45 contexts (19 original measures)",
         "5 table counts",
         "Opening, refresh, save and filters confirmed in Desktop"
       ]
@@ -183,7 +183,7 @@
   "repo": "https://github.com/eportaro/powerbi-25-reportes/tree/main/reportes/norte-ops-01",
   "pdf": "capturas/norte-ops-01-v2.pdf",
   "nota_datos": {
-    "es": "Demostración con datos sintéticos. El PDF es el export de Power BI Desktop; las dos tarjetas sin filas al corte muestran «En blanco». No contiene datos de clientes reales.",
-    "en": "Demonstration with synthetic data. The PDF is the Power BI Desktop export; the two cards with no eligible rows at cutoff show “(Blank)”. It contains no real customer data."
+    "es": "Demostración con datos sintéticos. El PDF es el export de Power BI Desktop, anterior a la revisión del 24/12/2026; en él, las dos tarjetas sin filas al corte muestran «En blanco». No contiene datos de clientes reales.",
+    "en": "Demonstration with synthetic data. The PDF is the Power BI Desktop export, prior to the 2026-12-24 revision; in it, the two cards with no eligible rows at cutoff show “(Blank)”. It contains no real customer data."
   }
 }

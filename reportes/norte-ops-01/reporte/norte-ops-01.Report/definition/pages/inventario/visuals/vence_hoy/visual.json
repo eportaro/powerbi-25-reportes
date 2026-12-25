@@ -23,11 +23,11 @@
                       "Entity": "FactCompra"
                     }
                   },
-                  "Property": "Compra pendiente"
+                  "Property": "Compra que vence al corte"
                 }
               },
-              "queryRef": "FactCompra.Compra pendiente",
-              "nativeQueryRef": "Compra pendiente",
+              "queryRef": "FactCompra.Compra que vence al corte",
+              "nativeQueryRef": "Compra que vence al corte",
               "active": true
             }
           ]
@@ -166,63 +166,5 @@
         }
       ]
     }
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "norte_fecha_prometida",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "FactCompra"
-              }
-            },
-            "Property": "fecha_prometida"
-          }
-        },
-        "type": "Categorical",
-        "howCreated": "User",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "f",
-              "Entity": "FactCompra",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "f"
-                          }
-                        },
-                        "Property": "fecha_prometida"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "datetime'2026-09-30T00:00:00'"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      }
-    ]
   }
 }

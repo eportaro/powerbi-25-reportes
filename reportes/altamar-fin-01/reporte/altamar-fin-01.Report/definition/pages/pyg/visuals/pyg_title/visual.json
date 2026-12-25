@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "pyg_title",
   "position": {
-    "x": 44.321480098446919,
-    "y": 321.98251718577615,
+    "x": 44.32148009844692,
+    "y": 320,
     "z": 30000,
-    "height": 28,
+    "height": 34,
     "width": 872,
     "tabOrder": 30000
   },

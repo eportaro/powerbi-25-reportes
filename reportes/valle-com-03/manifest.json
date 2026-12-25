@@ -32,8 +32,8 @@
     },
     {
       "path": "datos/fuentes/gestion.xlsx",
-      "sha256": "ba212049145d72c3b6f19b2f0c4592259e106e534fa22fcbd0e6ca1c2b6e9b34",
-      "bytes": 7592
+      "sha256": "4d70bbaf2e0a0ffdd5b9d6afc84689746d5745c32cda280d7ea7be578256a8fe",
+      "bytes": 7590
     },
     {
       "path": "datos/fuentes/legacy/ventas_lineas.csv",

@@ -56,13 +56,13 @@
     },
     {
       "path": "datos/fuentes/excel/mapeo_pyg.xlsx",
-      "sha256": "2d088ee8d9d5300447f2a0e7c42b0e77d707de4a9ccb323908251f7b45bfe8c9",
-      "bytes": 5722
+      "sha256": "c75d45de3979c0cfca977eb3341458c31bcd78464070f02e7e7aada3e25082a8",
+      "bytes": 5719
     },
     {
       "path": "datos/fuentes/excel/presupuesto_2026.xlsx",
-      "sha256": "6943ffdeadf835b65d8a4ed296b8126dd04018801eac1a8a524cf2693cd2e99a",
-      "bytes": 13296
+      "sha256": "a83b073727926a3a972f81bdc03aee417ff7169ddda511cda54af2b306760f0a",
+      "bytes": 13293
     },
     {
       "path": "datos/modelo/ControlExcepcion.csv",
@@ -101,8 +101,8 @@
     },
     {
       "path": "documentacion/guia-uso.md",
-      "sha256": "b3f89897dab1ca8e39060ec9e153732ed67027e13a43160f65e4f339b3f47cc0",
-      "bytes": 2316
+      "sha256": "f114379988966d8a894f1829dfbba2b2689fc3e2f7b1f38d987eaa4eabbb6330",
+      "bytes": 2389
     },
     {
       "path": "documentacion/indicadores.md",
@@ -121,8 +121,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "052321ab257c2ca378169cd3089d3320f082f3fb713609adf9e326060ed95804",
-      "bytes": 2705
+      "sha256": "465d7e8e4e4437d81bae98af8b0a124b9b5ec93e890bf413ace7aee8a42a932a",
+      "bytes": 2982
     },
     {
       "path": "reporte/altamar-fin-01.pbip",
@@ -196,8 +196,8 @@
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/exc_tabla/visual.json",
-      "sha256": "544b74d556643684860c8c5a2d66c5ca330ce218dc530fba92af1bb95095552d",
-      "bytes": 7004
+      "sha256": "320503eed944e06b06a94632d4e1684a84a0adabd49ed048f6cfefafab7fd61b",
+      "bytes": 7024
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/exc_title/visual.json",
@@ -256,7 +256,7 @@
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/kpi_MB_foot/visual.json",
-      "sha256": "15f13b7eb974ee33a1bf02379969725638ccd4737847f1f30f96d5d0809150d0",
+      "sha256": "c3cb3dd16351078d5e71fe5f5aa595ccfec356404506667e6736d6cdb741b4bf",
       "bytes": 2398
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/mes_label/visual.json",
-      "sha256": "e3391e7bdabb15b54d7aeb157e8d2ce67294e11eff63659a80c479ce135e9966",
-      "bytes": 2481
+      "sha256": "1428176070d96aa71b5f8d326db61371353dc70b7effe87f95fc5b5626061f83",
+      "bytes": 2496
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/periodo/visual.json",
@@ -326,8 +326,8 @@
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/pyg_sub/visual.json",
-      "sha256": "ed017123a5a1a4a13a21c7deec39ca926182da09f6a909174f60d711b1f9a278",
-      "bytes": 3106
+      "sha256": "1fb209ede90a12e118c76b8f3a210704668694e4ceb0a8085c9c544ceb61df2f",
+      "bytes": 3101
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/pyg_tabla/visual.json",
@@ -336,8 +336,8 @@
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/pyg_title/visual.json",
-      "sha256": "c5bd567ef1939fcbd250780f294ccd9c9218c0222587e5dbdcb989910826ef25",
-      "bytes": 2464
+      "sha256": "fcc3314ff317ce89e8df21a06e71feb1cd478bf4655403cc57b35e06b91f3a55",
+      "bytes": 2448
     },
     {
       "path": "reporte/altamar-fin-01.Report/definition/pages/pyg/visuals/sub/visual.json",
@@ -421,8 +421,8 @@
     },
     {
       "path": "reporte/altamar-fin-01.SemanticModel/definition/tables/ControlExcepcion.tmdl",
-      "sha256": "e932b8e127b86430c2878f883239279790ea87b52e56b1a3d7f2c432f4695f95",
-      "bytes": 2986
+      "sha256": "014bf7a542194f6c8b12203db0dd60cd8edbc0f8f346ec920289115e8dab5709",
+      "bytes": 3580
     },
     {
       "path": "reporte/altamar-fin-01.SemanticModel/definition/tables/DimCentro.tmdl",
@@ -471,5 +471,6 @@
     }
   ],
   "sourceEntryUnchanged": true,
-  "imageProvenance": "powerbi-desktop-pdf-render"
+  "imageProvenance": "powerbi-desktop-pdf-render",
+  "sourceDefinitionsUnchanged": false
 }

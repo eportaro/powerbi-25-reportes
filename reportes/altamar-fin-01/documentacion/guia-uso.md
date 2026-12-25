@@ -7,7 +7,7 @@ por centro.
 
 | Elemento | Uso y límite |
 |---|---|
-| Mes (uno) | Fija el mes y el acumulado de enero a ese mes. No recorta la tendencia, que siempre muestra los nueve meses |
+| Mes (Todas = último mes) | Fija el mes y el acumulado de enero a ese mes. En «Todas» muestra septiembre, el último mes cerrado. No recorta la tendencia, que siempre muestra los nueve meses |
 | Centro de costo | Filtra tarjetas, tabla, tendencia y centros. «Sin centro asignado» agrupa el real sin centro: no tiene presupuesto |
 | Tarjetas | Real del mes de ingresos netos, gastos operativos y resultado operativo, con su variación en S/ y lo que queda fuera de la comparación. Margen bruto % con su presupuesto |
 | Estado de resultados | Siete líneas, «Por clasificar» y cuatro subtotales; real, presupuesto, variación y fuera, del mes y acumulado |

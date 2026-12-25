@@ -32,8 +32,8 @@
     },
     {
       "path": "datos/fuentes/excel/plan_dotacion.xlsx",
-      "sha256": "1b1fd3a496948749910c6f50134f29e240cce9a474658ab1437172fc9ce3dafd",
-      "bytes": 11586
+      "sha256": "194a7887871a8ee2047a2ffe9315a5abf70c6901b1bcb72ac100f832900b3f30",
+      "bytes": 11583
     },
     {
       "path": "datos/fuentes/hris/areas.csv",
@@ -117,8 +117,8 @@
     },
     {
       "path": "documentacion/indicadores.md",
-      "sha256": "4354f09c0684c3acb2cc4913b6666e4ae545194b682af8fd484788416d71b6a7",
-      "bytes": 3890
+      "sha256": "6589fb7092d8287a5c7345d1d47c1bfcddac27338169507fc75ac426e1fe3e4f",
+      "bytes": 4594
     },
     {
       "path": "documentacion/reglas-negocio.md",
@@ -127,13 +127,13 @@
     },
     {
       "path": "ficha-galeria.json",
-      "sha256": "a4dfe878030ec418144d5fd22775e8aefbc452fe01487fd101a15cbf30427656",
+      "sha256": "33fcb26bbc546762ea0e85ca4682a1c3a420151365153cbde1513fa6bc475878",
       "bytes": 5081
     },
     {
       "path": "README.md",
-      "sha256": "8b9562981b2b9e4014e3ca226053ec168b0bd86fe746139f265bef14dcaf810d",
-      "bytes": 2598
+      "sha256": "857b22737bb07dbd49686c81c8325fd46cca6e2e69e2650743f427e03153275d",
+      "bytes": 2974
     },
     {
       "path": "reporte/sur-hr-01.pbip",
@@ -167,8 +167,8 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/areas_note/visual.json",
-      "sha256": "0b4aaa49a0f5b0d308d22fcd74eb4677a3d047a924fd3128930e0914d98d8854",
-      "bytes": 2489
+      "sha256": "e12094409a0bffcf770436f7719e28adee812c8515847dbd9f9b76e69a8e5ef2",
+      "bytes": 2522
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/areas_panel/visual.json",
@@ -192,8 +192,8 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/brecha_note/visual.json",
-      "sha256": "8c33c7866ada968e8cfdb2d5cd71c75ffd36bb00bd6a953bf62d1e6b2def4ced",
-      "bytes": 2410
+      "sha256": "91cae0fa6325a577d68ed73f565f0163ded76680dcac9a3350519d4197181599",
+      "bytes": 3815
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/brecha_panel/visual.json",
@@ -202,7 +202,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/brecha_value/visual.json",
-      "sha256": "41f35189e03180c914f05b4979ce5495380519dcad850473bab9de68fdbe0d3f",
+      "sha256": "207e95bb0d644f11d838958e4b87644dde94a1ce57228e739111e2a21c7682ac",
       "bytes": 3805
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/costo_note/visual.json",
-      "sha256": "7172ef1a1fa81a685b55eb9c77b56a5ee724c9438581687d10869c626af67459",
+      "sha256": "0519108e87753acdc2bd16f08dba42689bad9d940252f0eb3d5d66f6db09d376",
       "bytes": 2404
     },
     {
@@ -242,7 +242,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/costo_value/visual.json",
-      "sha256": "4796676e66ab0365d1b46b22ae9e40ce9e004b3c531d2e82e28bc28da322e42e",
+      "sha256": "d0e412032209a41ca506dc125e3592aec1587221c5db50bef8a4659066fe3836",
       "bytes": 3835
     },
     {
@@ -257,7 +257,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/dotacion_note/visual.json",
-      "sha256": "b736a654309a9ee552cf7bf667ddc21a4d9a91197f3fa6ba66d4f02a17640497",
+      "sha256": "601a952fc720ae90c566cfc7631e883742e7d312be28762bddf6d05d2827e5df",
       "bytes": 2414
     },
     {
@@ -267,12 +267,12 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/dotacion_plan/visual.json",
-      "sha256": "cfb8d29f5630e7476f29b034b286c86bc9df60e83903d1910b369340dfbee22f",
-      "bytes": 5937
+      "sha256": "2fce3d7f089abbe86e5b405e02e18cef002aa932c62621c1ab131e8ab5d59e7c",
+      "bytes": 6465
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/dotacion_value/visual.json",
-      "sha256": "b0c7a316bfb0969bbee270a7b98e159a3e1ab7a973a173407f3659ed40869244",
+      "sha256": "b5f35b1e8a5370e1ae71f87d22593558a060eb66e819d64b06897872deeaded7",
       "bytes": 3815
     },
     {
@@ -362,7 +362,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/plan_note/visual.json",
-      "sha256": "a5f0d4f15b72dd258c30b513ff428cfea43327bec5cc72da7e756461cbd49bbe",
+      "sha256": "1d7045e1371cf745ebe0dd67686c20b2cf13354ecffc906f5af546cf3e882f87",
       "bytes": 2395
     },
     {
@@ -372,7 +372,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/plan_value/visual.json",
-      "sha256": "79f151a216a9e2b4d1485c25e1b41ef1ae31f07d11310321be6688d948ad94d4",
+      "sha256": "16432dc0b0a697e93e9083b558541831f783c72b6edd1a0425ae1893a79d547e",
       "bytes": 3797
     },
     {
@@ -382,7 +382,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/rotacion_note/visual.json",
-      "sha256": "537d06098d84f965871477ef65fea47a10843e3877d8f46e181ee2da1e60ec85",
+      "sha256": "611f29fbb7375f8d670539dc2c9eba6ff86bf7a970ab4c5aa53f10af3ea27e00",
       "bytes": 2415
     },
     {
@@ -392,7 +392,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/rotacion_value/visual.json",
-      "sha256": "3979e089b2f0798a99334b3610cc218204bbd945d8f6ca799971b7b56761a9c0",
+      "sha256": "431c84671a7e3078fa9505e2b6c82e26abbda3172762fb2e08efed2976d9e614",
       "bytes": 3834
     },
     {
@@ -417,7 +417,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/trend_note/visual.json",
-      "sha256": "05c2f90290450ba43a8efd0e502afca23e8d93322f132996fea2c818c77d605e",
+      "sha256": "5819262cc71db094d7cdc57f75f5d2c345cec30b98f1cc8d6d9c24eb393506e3",
       "bytes": 2419
     },
     {
@@ -427,7 +427,7 @@
     },
     {
       "path": "reporte/sur-hr-01.Report/definition/pages/rrhh/visuals/trend_title/visual.json",
-      "sha256": "7174eebac8496c3684aefee6baf8c1fcf710808a1a764239e0ee235b9d41cb68",
+      "sha256": "2e9802ffad5fb3a82c542ca64a4475b64c3d37ad63e3e8e84b5d88f101d82ba1",
       "bytes": 2447
     },
     {
@@ -507,8 +507,8 @@
     },
     {
       "path": "reporte/sur-hr-01.SemanticModel/definition/tables/FactDotacion.tmdl",
-      "sha256": "a7857fb5a425f3564329564594cc3b52a92d873d73a8debef15a789bc40263b0",
-      "bytes": 8068
+      "sha256": "54d92feec8169315096b24865e5bb9b15a97812fb335d72270c61131967c3fc9",
+      "bytes": 8874
     },
     {
       "path": "reporte/sur-hr-01.SemanticModel/definition/tables/FactMovimiento.tmdl",
@@ -531,7 +531,7 @@
       "bytes": 3275
     }
   ],
-  "sourceDefinitionsUnchanged": true,
+  "sourceDefinitionsUnchanged": false,
   "runtimeChecked": "2026-10-10T18:46:44.343821+00:00",
   "runtimePassed": 3187,
   "refreshedOnAnotherMachine": false,

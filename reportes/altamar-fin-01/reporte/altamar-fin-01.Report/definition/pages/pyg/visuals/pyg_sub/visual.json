@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "pyg_sub",
   "position": {
-    "x": 40.410761266231013,
-    "y": 345.44683017907158,
+    "x": 40.41076126623101,
+    "y": 345.4468301790716,
     "z": 31000,
-    "height": 58.660782483238563,
-    "width": 872.09029958414669,
+    "height": 58.66078248323856,
+    "width": 872.0902995841467,
     "tabOrder": 31000
   },
   "visual": {
@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "“Fuera” = real sin presupuesto mensual (Publicidad y ventas, Sin centro asignado): se ve, pero no entra en la variación. Elegí una fila para ver su tendencia y centros.",
+                    "value": "“Fuera” = real sin presupuesto mensual (Publicidad y ventas, Sin centro asignado): se ve, pero no entra en la variación. Elige una fila para ver su tendencia y centros.",
                     "textStyle": {
                       "fontFamily": "Segoe UI",
                       "fontSize": "8.2pt",

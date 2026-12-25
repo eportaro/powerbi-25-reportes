@@ -1,7 +1,7 @@
 # Servicios Sur — Dotación y rotación
 
 Demo sintética de RRHH. Una página Power BI, ocho tablas, quince relaciones y
-diecisiete medidas DAX. Fuentes HRIS CSV, planillas CSV y Excel de planificación.
+dieciocho medidas DAX. Fuentes HRIS CSV, planillas CSV y Excel de planificación.
 
 ## Abrir y usar
 
@@ -27,9 +27,14 @@ RAW independiente; apertura, actualización y guardado se comprobaron en Desktop
 La copia portable cambia únicamente DataFolder y excluye cachés; aún no se ha
 refrescado esta copia en otra máquina.
 
+La revisión del 24/12/2026 separa los colores de personas y plan, agranda las notas
+que salían cortadas y agrega bajo la brecha el área que más la explica
+(«Operaciones -7 · demás áreas +2»). Esa medida se revisó contra los datos, pero la
+revisión aún no se abrió en Desktop; las 17 medidas comprobadas no cambiaron.
+
 `capturas/sur-hr-01.pdf` es el export original de Desktop; el PNG se renderizó
-desde ese PDF. Se conservan los pequeños iconos grises del export y el color
-similar de ambas series. Empresa y personas son ficticias. Se publica el proyecto
+desde ese PDF. Ambos son anteriores a la revisión del 24/12/2026: muestran las dos
+series del mismo color y los pequeños iconos grises del export. Empresa y personas son ficticias. Se publica el proyecto
 descargable; no es un enlace interactivo del servicio Power BI.
 
 ## PDF e imagen

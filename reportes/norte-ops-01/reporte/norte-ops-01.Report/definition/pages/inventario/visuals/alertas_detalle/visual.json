@@ -126,6 +126,38 @@
               "nativeQueryRef": "Objetivo unidades",
               "active": true,
               "displayName": "Objetivo"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactInventario"
+                    }
+                  },
+                  "Property": "Pendiente en alerta"
+                }
+              },
+              "queryRef": "FactInventario.Pendiente en alerta",
+              "nativeQueryRef": "Pendiente en alerta",
+              "active": true,
+              "displayName": "Pendiente"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactInventario"
+                    }
+                  },
+                  "Property": "Atrasado en alerta"
+                }
+              },
+              "queryRef": "FactInventario.Atrasado en alerta",
+              "nativeQueryRef": "Atrasado en alerta",
+              "active": true,
+              "displayName": "Atrasado"
             }
           ]
         }

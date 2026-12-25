@@ -36,18 +36,18 @@
     },
     {
       "path": "datos/fuentes/excel/equivalencias_sku.xlsx",
-      "sha256": "a5e5c2d51e8d6b084a52e32f994ce2bb04c08040dee728ae68feb8ebc0f075a9",
-      "bytes": 6071
+      "sha256": "3bd0bdce516fdbab2084a08ea56737bec700b096986dbc34307833d5289da02f",
+      "bytes": 6068
     },
     {
       "path": "datos/fuentes/excel/metas_comerciales_2026.xlsx",
-      "sha256": "4becfa29955d00c5b6cdf1070b7aade32b258a6578079ba4a1623b2d97875804",
-      "bytes": 8384
+      "sha256": "9b4cbc91739e31ac61705ef4030dcde09a0f3bec8e4ee8397097d6313219f7d7",
+      "bytes": 8381
     },
     {
       "path": "datos/fuentes/excel/reporte_directorio_2026.xlsx",
-      "sha256": "45dd39ac3167a95681ad704cda58da25dc9bb013fdbeacc055fe9b4df6004247",
-      "bytes": 6365
+      "sha256": "2e192975dfb29471a8106a43dea3481eb98061df0bad457ebfdcc0e16f425e61",
+      "bytes": 6362
     },
     {
       "path": "datos/fuentes/fotos_cierre_cusco/IMG-20260902-WA1002.jpg",
