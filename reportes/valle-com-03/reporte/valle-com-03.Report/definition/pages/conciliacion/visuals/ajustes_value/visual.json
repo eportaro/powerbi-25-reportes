@@ -23,11 +23,11 @@
                       "Entity": "FactVenta"
                     }
                   },
-                  "Property": "Ajustes de cierre"
+                  "Property": "Ajustes de cierre tarjeta"
                 }
               },
-              "queryRef": "FactVenta.Ajustes de cierre",
-              "nativeQueryRef": "Ajustes de cierre",
+              "queryRef": "FactVenta.Ajustes de cierre tarjeta",
+              "nativeQueryRef": "Ajustes de cierre tarjeta",
               "active": true
             }
           ]

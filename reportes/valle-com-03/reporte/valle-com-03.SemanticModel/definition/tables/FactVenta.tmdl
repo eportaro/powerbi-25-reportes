@@ -158,6 +158,30 @@ table FactVenta
 		displayFolder: 05 Formato
 		lineageTag: c837a0d0-2407-5a69-8d20-2bf81bc2bb33
 
+	/// Texto de tarjeta: ajuste del período; avisa cuando el filtro pide un reparto que no existe.
+	measure 'Ajustes de cierre tarjeta' = IF ( ISCROSSFILTERED ( DimCliente ) || ISCROSSFILTERED ( DimProducto ) || ISCROSSFILTERED ( DimAsesorHistorico ) || ISCROSSFILTERED ( DimAsesorActual ), "No se reparte", FORMAT ( COALESCE ( [Ajustes de cierre], 0 ), """S/ ""#,0.00" ) )
+		isHidden
+		displayFolder: 06 Tarjetas
+		lineageTag: 63181f62-064d-5ec2-82e9-9f1798ce4172
+
+	/// Texto de tarjeta: cero cuando toda la venta recibida tiene asesor histórico.
+	measure 'Venta sin historia tarjeta' = IF ( ISBLANK ( [Venta recibida] ), "Sin datos", FORMAT ( COALESCE ( [Venta sin historia], 0 ), """S/ ""#,0.00" ) )
+		isHidden
+		displayFolder: 06 Tarjetas
+		lineageTag: 3999f29f-e945-5d38-b4eb-a76fa277f97b
+
+	/// Texto de tarjeta: avisa cuando el filtro no admite meta.
+	measure 'Meta comercial tarjeta' = IF ( ISBLANK ( [Meta comercial] ), "No aplica", FORMAT ( [Meta comercial], """S/ ""#,0.00" ) )
+		isHidden
+		displayFolder: 06 Tarjetas
+		lineageTag: 10b91815-20ae-5a27-ab93-d7a042242a75
+
+	/// Texto de tarjeta: distingue meta no aplicable de cierre pendiente.
+	measure 'Cumplimiento tarjeta' = IF ( ISBLANK ( [Meta comercial] ), "No aplica", IF ( ISBLANK ( [Cumplimiento] ), "Pendiente", FORMAT ( [Cumplimiento], "0.0%" ) ) )
+		isHidden
+		displayFolder: 06 Tarjetas
+		lineageTag: 7442b877-60d6-555a-a773-46bc447f05c8
+
 	column line_id
 		dataType: string
 		isHidden

@@ -12,7 +12,7 @@ metas/cartera/equivalencias/ajuste de cierre. Conexión SQL real no ejecutada.
 3. Actualice y guarde. Esta copia portable no se ha refrescado en otra PC.
 
 Modelo de tres hechos, cinco dimensiones y ocho relaciones unidireccionales.
-26 medidas DAX en cinco carpetas: 23 indicadores y 3 que solo dan color. Dos páginas:
+30 medidas DAX en seis carpetas: 23 indicadores, 3 que solo dan color y 4 que dan el texto de una tarjeta. Dos páginas:
 Resultado comercial y Conciliación. Los 23 indicadores se comprobaron en el motor contra
 RAW independiente: 98 contextos / 2.262 controles.
 

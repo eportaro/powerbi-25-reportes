@@ -23,11 +23,11 @@
                       "Entity": "FactVenta"
                     }
                   },
-                  "Property": "Venta sin historia"
+                  "Property": "Venta sin historia tarjeta"
                 }
               },
-              "queryRef": "FactVenta.Venta sin historia",
-              "nativeQueryRef": "Venta sin historia",
+              "queryRef": "FactVenta.Venta sin historia tarjeta",
+              "nativeQueryRef": "Venta sin historia tarjeta",
               "active": true
             }
           ]

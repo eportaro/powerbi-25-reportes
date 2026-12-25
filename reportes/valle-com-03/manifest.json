@@ -127,8 +127,8 @@
     },
     {
       "path": "documentacion/indicadores.md",
-      "sha256": "f8d34a517221e4141f6a5ba4a872520b47b6020dfde5d71d6d6f27c8b1f87280",
-      "bytes": 7837
+      "sha256": "9c862810a418625867fa02817e4959732e9f0cf7437d89aa7711e49566d71325",
+      "bytes": 9071
     },
     {
       "path": "documentacion/reglas-negocio.md",
@@ -142,8 +142,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "adfb23ae5846e3655c44a21980eb3e35979d5bf345bed7f4f2969df28da6571f",
-      "bytes": 2043
+      "sha256": "4d866392e2b2bbf4bd40d82bcc805ac489a0fb3b817a61b6db4e476449689d48",
+      "bytes": 2077
     },
     {
       "path": "reporte/valle-com-03.pbip",
@@ -177,8 +177,8 @@
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/ajustes_value/visual.json",
-      "sha256": "1abe3c8aa4f58bb217a04401051c24640c9dc74a06d44f9e5d8d6f62991fd6f3",
-      "bytes": 3803
+      "sha256": "1cc8410e6dd2c35dcf3aa017bc1ea0cd0b724b2ba50589ac9467a9c52b21a89d",
+      "bytes": 3827
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/brand/visual.json",
@@ -402,8 +402,8 @@
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/unknown_amount/visual.json",
-      "sha256": "40c5f33f1e05011edf5cf64bb211472169196520f925fefff0d38898b80e439c",
-      "bytes": 3808
+      "sha256": "fa3c1da01ce0bd2cdd9f5dbd40897dbcabae5951eed98d27388c8ab8b2ad0a02",
+      "bytes": 3832
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/conciliacion/visuals/unknown_note/visual.json",
@@ -457,8 +457,8 @@
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/resultado/visuals/cumplimiento_value/visual.json",
-      "sha256": "af4935ba815dea38854f0c10092812edd482fec4919e2c8906e34644b19d705c",
-      "bytes": 3987
+      "sha256": "e0b00f8e127bbdeb2b4632d1881312e7ec6a4184fcc4a0462cc3cda73116148d",
+      "bytes": 4011
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/resultado/visuals/current_note/visual.json",
@@ -587,8 +587,8 @@
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/resultado/visuals/meta_value/visual.json",
-      "sha256": "0a9b82a37866b1cf3ccb990c091fb4447ccdb15fd1f569fd41b0117ef83c4332",
-      "bytes": 3791
+      "sha256": "7e99cc65757461bf6783d5cb67e879f8229321474e88d3e50a46d044a6a358cf",
+      "bytes": 3815
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/resultado/visuals/oficial_label/visual.json",
@@ -762,8 +762,8 @@
     },
     {
       "path": "reporte/valle-com-03.SemanticModel/definition/tables/FactVenta.tmdl",
-      "sha256": "248854eca51f0cdccceda068ab37c9f6abb2728ae96ca7142359291d95cbcba9",
-      "bytes": 13544
+      "sha256": "e54c17a4c2cb50a9ae83c79d3cc8050d156f01d4bc4989f21cae0ab026759606",
+      "bytes": 14978
     },
     {
       "path": "reporte/valle-com-03.SemanticModel/definition.pbism",

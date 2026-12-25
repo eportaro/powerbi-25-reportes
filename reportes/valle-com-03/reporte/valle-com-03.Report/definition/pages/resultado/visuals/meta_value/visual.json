@@ -23,11 +23,11 @@
                       "Entity": "FactVenta"
                     }
                   },
-                  "Property": "Meta comercial"
+                  "Property": "Meta comercial tarjeta"
                 }
               },
-              "queryRef": "FactVenta.Meta comercial",
-              "nativeQueryRef": "Meta comercial",
+              "queryRef": "FactVenta.Meta comercial tarjeta",
+              "nativeQueryRef": "Meta comercial tarjeta",
               "active": true
             }
           ]

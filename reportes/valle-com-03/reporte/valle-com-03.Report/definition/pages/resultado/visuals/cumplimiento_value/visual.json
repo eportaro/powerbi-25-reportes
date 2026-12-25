@@ -23,11 +23,11 @@
                       "Entity": "FactVenta"
                     }
                   },
-                  "Property": "Cumplimiento"
+                  "Property": "Cumplimiento tarjeta"
                 }
               },
-              "queryRef": "FactVenta.Cumplimiento",
-              "nativeQueryRef": "Cumplimiento",
+              "queryRef": "FactVenta.Cumplimiento tarjeta",
+              "nativeQueryRef": "Cumplimiento tarjeta",
               "active": true
             }
           ]

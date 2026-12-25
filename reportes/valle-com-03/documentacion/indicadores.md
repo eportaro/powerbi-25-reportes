@@ -261,3 +261,43 @@ Técnico oculto: True.
 ```dax
 IF ( ISBLANK ( [Diferencia de puente] ), "#657886", IF ( ABS ( [Diferencia de puente] ) < 0.005, "#087F73", "#B4232A" ) )
 ```
+
+## 06 Tarjetas · Ajustes de cierre tarjeta
+
+Texto de tarjeta: ajuste del período; avisa cuando el filtro pide un reparto que no existe.
+
+Técnico oculto: True.
+
+```dax
+IF ( ISCROSSFILTERED ( DimCliente ) || ISCROSSFILTERED ( DimProducto ) || ISCROSSFILTERED ( DimAsesorHistorico ) || ISCROSSFILTERED ( DimAsesorActual ), "No se reparte", FORMAT ( COALESCE ( [Ajustes de cierre], 0 ), """S/ ""#,0.00" ) )
+```
+
+## 06 Tarjetas · Venta sin historia tarjeta
+
+Texto de tarjeta: cero cuando toda la venta recibida tiene asesor histórico.
+
+Técnico oculto: True.
+
+```dax
+IF ( ISBLANK ( [Venta recibida] ), "Sin datos", FORMAT ( COALESCE ( [Venta sin historia], 0 ), """S/ ""#,0.00" ) )
+```
+
+## 06 Tarjetas · Meta comercial tarjeta
+
+Texto de tarjeta: avisa cuando el filtro no admite meta.
+
+Técnico oculto: True.
+
+```dax
+IF ( ISBLANK ( [Meta comercial] ), "No aplica", FORMAT ( [Meta comercial], """S/ ""#,0.00" ) )
+```
+
+## 06 Tarjetas · Cumplimiento tarjeta
+
+Texto de tarjeta: distingue meta no aplicable de cierre pendiente.
+
+Técnico oculto: True.
+
+```dax
+IF ( ISBLANK ( [Meta comercial] ), "No aplica", IF ( ISBLANK ( [Cumplimiento] ), "Pendiente", FORMAT ( [Cumplimiento], "0.0%" ) ) )
+```
