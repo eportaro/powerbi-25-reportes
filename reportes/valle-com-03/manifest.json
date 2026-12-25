@@ -17,13 +17,13 @@
   "files": [
     {
       "path": "capturas/valle-com-03-1.png",
-      "sha256": "2ced4a642f27fb23e30a8df41c744ce034f0ba7f41c06c3ce660e58344a1dae5",
-      "bytes": 133866
+      "sha256": "563538e9b9513796483ac8da0be1a0deb13c66ec1f666f827412539a593a2340",
+      "bytes": 189944
     },
     {
       "path": "capturas/valle-com-03-2.png",
-      "sha256": "c4a9316e4eac4363db57c0b7bd70ad20d91b464e29fc8c9e4b9f6e20589c42a6",
-      "bytes": 189960
+      "sha256": "8d1f7e5bbf53fc49ab820a490195ad0ef93667f8c8cfbf52c150c791e1882a46",
+      "bytes": 206857
     },
     {
       "path": "capturas/valle-com-03.pdf",
@@ -142,8 +142,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "cd25fbc137d99d6ad37a0048012b29f2c71110ebdf026e98e187b96dd33b4fe4",
-      "bytes": 2151
+      "sha256": "adfb23ae5846e3655c44a21980eb3e35979d5bf345bed7f4f2969df28da6571f",
+      "bytes": 2043
     },
     {
       "path": "reporte/valle-com-03.pbip",
@@ -482,13 +482,13 @@
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/resultado/visuals/cut/visual.json",
-      "sha256": "05296c295c7e4a2a1841451875ef7e016007c0ff22d868e0bc3d5f0b2ba117b4",
-      "bytes": 2831
+      "sha256": "cda53581a271e64ca3a93f5d6824467c4ae0dbcd267e78d30ca5821c75e02ced",
+      "bytes": 2848
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/resultado/visuals/footer/visual.json",
-      "sha256": "88e87c54d493e7fe959549717488a17628852f1b5d7afff0c41752a3dc51c95d",
-      "bytes": 2978
+      "sha256": "c73a9c73f59756156e28cda4f96b9457411b13c74710acb9e4f5a332bbf38b2f",
+      "bytes": 2976
     },
     {
       "path": "reporte/valle-com-03.Report/definition/pages/resultado/visuals/historic_note/visual.json",

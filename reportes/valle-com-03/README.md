@@ -19,9 +19,8 @@ RAW independiente: 98 contextos / 2.262 controles.
 Los datos originales se conservan en `datos/fuentes`; el modelo procesado está
 en `datos/modelo`. Desktop refresca el modelo procesado, no ejecuta el ETL.
 Reglas, definiciones y guía están en `documentacion`. El PBIP es la revisión
-visual 3: conserva la distribución de la 2, comprobada en Desktop, y cambia colores por
-estado y textos. Falta abrir la 3 en Desktop. PDF/PNG son de una exportación anterior y no
-muestran esos cambios.
+visual 4, abierta y actualizada en Desktop con sus dos páginas. Las dos imágenes PNG son de
+esa revisión; el PDF es de una exportación anterior y no muestra los últimos cambios.
 
 ## English
 
@@ -31,9 +30,8 @@ The package contains synthetic RAW sources, eight model tables, 26 DAX measures
 (23 indicators and 3 that only set colors), two native report pages and the original PDF
 export. For the 23 indicators, 98 engine contexts / 2,262 checks match an independent RAW
 reconstruction. The portable copy has not been
-refreshed on another computer. The PBIP is the third visual revision: it keeps the
-Desktop-reviewed layout of the second and changes status colors and wording. The third has
-not been opened in Desktop yet. PDF/PNG files come from an earlier export and do not show
-those changes.
+refreshed on another computer. The PBIP is the fourth visual revision, opened and
+refreshed in Desktop on both pages. The two PNG images show that revision; the PDF comes
+from an earlier export and does not show the latest changes.
 
-Publication is handled separately; the gallery card remains `ready:false`.
+Publication is handled separately.
