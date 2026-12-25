@@ -1,5 +1,5 @@
 {
-  "name": "Portaro Mint",
+  "name": "portaro-mint.json",
   "dataColors": [
     "#087C83",
     "#10243A",
@@ -29,7 +29,7 @@
             "show": true,
             "fontSize": 12,
             "fontFamily": "Segoe UI",
-            "color": {
+            "fontColor": {
               "solid": {
                 "color": "#15283B"
               }

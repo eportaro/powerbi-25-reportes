@@ -3,9 +3,9 @@
   "name": "periodo",
   "position": {
     "x": 1096,
-    "y": 100,
+    "y": 98,
     "z": 7000,
-    "height": 70,
+    "height": 76,
     "width": 320,
     "tabOrder": 7000
   },
@@ -252,7 +252,7 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "andina_meses_elegibles",
+        "name": "andina_meses_elegibles_operacion",
         "field": {
           "Column": {
             "Expression": {
