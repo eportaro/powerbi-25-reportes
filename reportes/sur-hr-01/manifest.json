@@ -32,8 +32,8 @@
     },
     {
       "path": "datos/fuentes/excel/plan_dotacion.xlsx",
-      "sha256": "1b1fd3a496948749910c6f50134f29e240cce9a474658ab1437172fc9ce3dafd",
-      "bytes": 11586
+      "sha256": "194a7887871a8ee2047a2ffe9315a5abf70c6901b1bcb72ac100f832900b3f30",
+      "bytes": 11583
     },
     {
       "path": "datos/fuentes/hris/areas.csv",

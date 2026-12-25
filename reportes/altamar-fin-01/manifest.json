@@ -56,13 +56,13 @@
     },
     {
       "path": "datos/fuentes/excel/mapeo_pyg.xlsx",
-      "sha256": "2d088ee8d9d5300447f2a0e7c42b0e77d707de4a9ccb323908251f7b45bfe8c9",
-      "bytes": 5722
+      "sha256": "c75d45de3979c0cfca977eb3341458c31bcd78464070f02e7e7aada3e25082a8",
+      "bytes": 5719
     },
     {
       "path": "datos/fuentes/excel/presupuesto_2026.xlsx",
-      "sha256": "6943ffdeadf835b65d8a4ed296b8126dd04018801eac1a8a524cf2693cd2e99a",
-      "bytes": 13296
+      "sha256": "a83b073727926a3a972f81bdc03aee417ff7169ddda511cda54af2b306760f0a",
+      "bytes": 13293
     },
     {
       "path": "datos/modelo/ControlExcepcion.csv",

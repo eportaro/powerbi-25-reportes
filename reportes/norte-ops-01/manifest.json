@@ -99,8 +99,8 @@
     },
     {
       "path": "datos/fuentes/excel/politicas_reposicion.xlsx",
-      "sha256": "993ba7591046120d4d36edfa66f25c087a3df0c25dada379ec1bc92e70d516a1",
-      "bytes": 6293
+      "sha256": "2357fec2b8591d174b66be4fc02bfa985f7c2b0954f8e3e2a044aad38c14c978",
+      "bytes": 6290
     },
     {
       "path": "datos/modelo/DimAlmacen.csv",
