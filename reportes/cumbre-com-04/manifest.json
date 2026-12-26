@@ -16,18 +16,18 @@
   "files": [
     {
       "path": "capturas/cumbre-com-04-conciliacion.png",
-      "sha256": "3b44f358d2eff7f1953aba81272a3db0300fef7e8355a0e39399c4c7d6f10d5e",
-      "bytes": 188673
+      "sha256": "ad0b45b9b8eaff84ec145985af44c5bdae257fa70f48642f37d36ae42efd0a87",
+      "bytes": 122173
     },
     {
       "path": "capturas/cumbre-com-04-ventas.png",
-      "sha256": "9ce093db103b94e68da5a0a1f399af7c6d33070e6d2c7edc734e9adce4d20217",
-      "bytes": 269960
+      "sha256": "67e382e055e2a152f5025960a5a07cbfe73c2a10ce1b52f1973221779057c9a5",
+      "bytes": 184072
     },
     {
       "path": "capturas/cumbre-com-04.pdf",
-      "sha256": "3afc8ce8bdc68f8a3da48d96fd51550069751435c10ae4c169777f570c70bb8f",
-      "bytes": 294007
+      "sha256": "8a6da825e72621fbf96b235b43978b8306f40c3ddef4d1d91004b1b8b50dfd00",
+      "bytes": 291746
     },
     {
       "path": "datos/fuentes/diccionario.json",
@@ -391,8 +391,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "02e87a0fef56045d11647fec1730c4ee0f0f71bc00f29719577ae73166d683d1",
-      "bytes": 3550
+      "sha256": "21ff3d710fae3eda20fcdb5e3d394f15e82f374b00b5188201769fafa63dda8e",
+      "bytes": 3461
     },
     {
       "path": "reporte/cumbre-com-04.pbip",

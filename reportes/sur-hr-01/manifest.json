@@ -17,13 +17,13 @@
   "files": [
     {
       "path": "capturas/sur-hr-01.pdf",
-      "sha256": "c5ff62937f6fe672dffe7917671d4dfd5d31ddf8f31542f7c626cfa50bc12327",
-      "bytes": 148821
+      "sha256": "4e8e93d67bc55a75bffb46e1748d8f882661b611ea6b9099d83c3f7ba06473c8",
+      "bytes": 181857
     },
     {
       "path": "capturas/sur-hr-01.png",
-      "sha256": "32c3c57c1cd253dcc0f3d0ca249f543332f69e95f967b784d2e78c20f0e28825",
-      "bytes": 196074
+      "sha256": "5da0471336f05a2c7cf49f6710224e107d276981232ca9e36d4a326eb37fde2f",
+      "bytes": 154167
     },
     {
       "path": "datos/fuentes/diccionario.json",
@@ -132,8 +132,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "857b22737bb07dbd49686c81c8325fd46cca6e2e69e2650743f427e03153275d",
-      "bytes": 2974
+      "sha256": "e4541ff0831439de4444eb5542510effa53df50319a7eb400b8a8573bbe79e7f",
+      "bytes": 2915
     },
     {
       "path": "reporte/sur-hr-01.pbip",

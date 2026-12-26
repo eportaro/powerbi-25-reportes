@@ -95,8 +95,8 @@
         "en": "Delivery"
       },
       "texto": {
-        "es": "Dos páginas nativas revisadas en Desktop, PBIP portable y PDF/PNG de la exportación anterior conservada.",
-        "en": "Two native pages reviewed in Desktop, portable PBIP and preserved PDF/PNG from the previous export."
+        "es": "Dos páginas nativas revisadas en Desktop, PBIP portable, PDF original y PNG.",
+        "en": "Two native pages reviewed in Desktop, portable PBIP, original PDF and PNG."
       }
     }
   ],
@@ -173,7 +173,7 @@
   "pdf": "capturas/valle-com-03.pdf",
   "repo": "https://github.com/eportaro/powerbi-25-reportes/tree/main/reportes/valle-com-03",
   "nota_datos": {
-    "es": "Empresa y datos ficticios; PDF/PNG conservan una exportación anterior y pueden diferir de la revisión actual del PBIP.",
-    "en": "Fictional company and data; PDF/PNG preserve a previous export and may differ from the current PBIP layout."
+    "es": "Empresa y datos ficticios; PDF/PNG son de la revisión actual del PBIP.",
+    "en": "Fictional company and data; PDF/PNG show the current PBIP revision."
   }
 }

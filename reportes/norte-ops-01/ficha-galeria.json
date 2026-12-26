@@ -183,7 +183,7 @@
   "repo": "https://github.com/eportaro/powerbi-25-reportes/tree/main/reportes/norte-ops-01",
   "pdf": "capturas/norte-ops-01-v2.pdf",
   "nota_datos": {
-    "es": "Demostración con datos sintéticos. El PDF es el export de Power BI Desktop, anterior a la revisión del 24/12/2026; en él, las dos tarjetas sin filas al corte muestran «En blanco». No contiene datos de clientes reales.",
-    "en": "Demonstration with synthetic data. The PDF is the Power BI Desktop export, prior to the 2026-12-24 revision; in it, the two cards with no eligible rows at cutoff show “(Blank)”. It contains no real customer data."
+    "es": "Demostración con datos sintéticos. El PDF es el export de Power BI Desktop del 26/12/2026. No contiene datos de clientes reales.",
+    "en": "Demonstration with synthetic data. The PDF is the Power BI Desktop export of 2026-12-26. It contains no real customer data."
   }
 }

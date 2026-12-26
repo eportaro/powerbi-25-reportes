@@ -16,13 +16,13 @@
   "files": [
     {
       "path": "capturas/altamar-fin-01-desktop.pdf",
-      "sha256": "f5561c4a5657878e96e15a23d3a9422af1ac213736b0c59d524af3a50c2754ba",
-      "bytes": 187571
+      "sha256": "9251d01c3987ebe3a51a50436947eb2d7fdeaae7a21abd010e677dd34531dd58",
+      "bytes": 184595
     },
     {
       "path": "capturas/altamar-fin-01-desktop.png",
-      "sha256": "d5d9114c00e8219df95c6a9d4074db426990fd619712134ed86ec82cd4e40f36",
-      "bytes": 351161
+      "sha256": "e18036b2cb43e0c667e522c17957958dec5416c18309b38d20cc0eccfa69650d",
+      "bytes": 241237
     },
     {
       "path": "datos/fuentes/diccionario.json",
@@ -121,8 +121,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "465d7e8e4e4437d81bae98af8b0a124b9b5ec93e890bf413ace7aee8a42a932a",
-      "bytes": 2982
+      "sha256": "a32922391ffb5b40ffdb46835ab1512cf1f3182a843b395ddb8afb893bc94bba",
+      "bytes": 3007
     },
     {
       "path": "reporte/altamar-fin-01.pbip",

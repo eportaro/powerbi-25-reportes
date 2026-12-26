@@ -36,7 +36,7 @@ Se publica el proyecto descargable; no es un enlace interactivo del servicio Pow
 
 La revisión del 24/12/2026 muestra las excepciones con su nombre en vez del código interno,
 baja y agranda los títulos que salían cortados y pasa los textos a tuteo. Las cifras y las
-31 medidas no cambian. Aún no se abrió en Desktop: el PDF y el PNG son anteriores.
+31 medidas no cambian. Se abrió y actualizó en Desktop el 26/12/2026; el PDF y el PNG son de esa revisión.
 
 ## PDF e imagen
 

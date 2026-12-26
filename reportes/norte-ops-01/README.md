@@ -23,13 +23,13 @@ Reglas completas y explicación de indicadores en `documentacion/`.
 
 La comprobación previa del motor concilió 1.412 controles RAW/modelo/DAX; apertura, actualización, guardado y filtros se comprobaron en Desktop. La copia portable cambia únicamente el
 parámetro DataFolder y excluye cachés; aún no se ha refrescado esta copia en otra máquina.
-Se incluyen el **PDF exportado de Power BI Desktop** y su render PNG; la previsualización HTML anterior conserva su etiqueta. El PDF corresponde a la revisión v2 guardada en Desktop (11/10/2026), con títulos y cabeceras completos; las dos tarjetas sin filas al corte muestran «En blanco».
+Se incluyen el **PDF exportado de Power BI Desktop** y su render PNG; la previsualización HTML anterior conserva su etiqueta. Ambos se exportaron el 26/12/2026 y muestran la revisión del 24/12/2026.
 
 La revisión del 24/12/2026 agrega a cada alerta la compra pendiente y la atrasada, muestra 0 en
 «Vence al corte» y «Fecha por confirmar» cuando no hay líneas, y avisa que SKU-099 (7 unidades en
 LIM, S/ 84,00) queda fuera de los totales porque no está en el maestro. Son cuatro medidas nuevas,
-revisadas contra los datos; las 19 comprobadas en el motor no cambiaron. Aún no se abrió en
-Desktop: el PDF y el PNG son anteriores.
+revisadas contra los datos; las 19 comprobadas en el motor no cambiaron. Se abrió y
+actualizó en Desktop el 26/12/2026.
 
 No hay histórico suficiente para rotación, cobertura ni proyecciones. Se publica el proyecto descargable; no es un enlace interactivo del servicio Power BI.
 
@@ -43,5 +43,5 @@ No hay histórico suficiente para rotación, cobertura ni proyecciones. Se publi
 
 ## Open in Power BI Desktop
 
-Open `reporte/norte-ops-01-v2.pbip`, then set **DataFolder** under Transform data → Edit parameters to the absolute path of this folder’s `datos/modelo`. Refresh and save. Data is synthetic, at 2026-09-30 cutoff. Desktop reads the prepared model CSV files; it does not transform RAW sources. The portable copy has not been refreshed on a different machine. The PDF is the v2 revision saved in Desktop (2026-10-11), with full titles and headers; in it, the two cards with no eligible rows at cutoff show “(Blank)”. The 2026-12-24 revision shows 0 there, adds pending and late purchases to each alert, and states that SKU-099 is excluded from the totals; it has not been opened in Desktop yet.
+Open `reporte/norte-ops-01-v2.pbip`, then set **DataFolder** under Transform data → Edit parameters to the absolute path of this folder’s `datos/modelo`. Refresh and save. Data is synthetic, at 2026-09-30 cutoff. Desktop reads the prepared model CSV files; it does not transform RAW sources. The portable copy has not been refreshed on a different machine. The PDF and PNG were exported on 2026-12-26 and show the 2026-12-24 revision: the two cards with no eligible rows at cutoff show 0, each alert includes pending and late purchases, and SKU-099 is stated as excluded from the totals.
 

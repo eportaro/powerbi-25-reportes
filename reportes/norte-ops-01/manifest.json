@@ -14,13 +14,13 @@
   "files": [
     {
       "path": "capturas/norte-ops-01-v2-desktop.png",
-      "sha256": "9a03f6cb8623b14d30a4c0c49f8adf07b0c4b7e04eef27df2c85981b6be60a24",
-      "bytes": 261566
+      "sha256": "dfee6ababeb0a68d85e5f7686745869423657cb257b91365538d3ee11c860a29",
+      "bytes": 181636
     },
     {
       "path": "capturas/norte-ops-01-v2.pdf",
-      "sha256": "0ad3c397f5cf80acba980b73e52b2f221529d9b1679c6420d1e2ccbec0f80944",
-      "bytes": 145817
+      "sha256": "7611fd06fa506e675fcd2097ea6ed5ee9eed5e11acb82abb1676102f6aa52489",
+      "bytes": 128509
     },
     {
       "path": "capturas/previsualizacion-html.png",
@@ -139,13 +139,13 @@
     },
     {
       "path": "ficha-galeria.json",
-      "sha256": "81c64cd203de8eb3e91405a1db954eacc3d8633ad0978892a9d8b8eeb46fc7d3",
-      "bytes": 7758
+      "sha256": "48b959ee51918ba79646a6cb9d8d3237dbb5581ab5b61a16c9e88219137cf804",
+      "bytes": 7572
     },
     {
       "path": "README.md",
-      "sha256": "59585364b78af74a078bb2bdf55e05ad5565cf9b86f123665af3378489135b6d",
-      "bytes": 3422
+      "sha256": "5aafca92db74b04be9f38061207115accca9701a309c1a1d102d6692f3fdc8df",
+      "bytes": 3208
     },
     {
       "path": "reporte/norte-ops-01-v2.pbip",
