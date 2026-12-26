@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Facturable este mes"
+                  "Property": "Facturable este mes tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Facturable este mes",
-              "nativeQueryRef": "Facturable este mes",
+              "queryRef": "FactVentaLinea.Facturable este mes tarjeta",
+              "nativeQueryRef": "Facturable este mes tarjeta",
               "active": true,
               "displayName": "facturable del mes en curso"
             }

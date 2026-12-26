@@ -166,6 +166,136 @@
       "source": "tendencia",
       "target": "vencidos_valor",
       "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "periodo_mostrado",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "corte",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "lectura_cumplimiento",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "lectura_esperado",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "senal_0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "senal_1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "senal_2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "senal_3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_venta_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_cumplimiento_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_cumplimiento_ctx0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_gap_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_gap_ctx0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_gap_ctx1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_yoy_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_yoy_ctx0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_pending_valor",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "kpi_pending_ctx0",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "tendencia",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "zonas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "puente_ajustes",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "puente_oficial",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "pendiente_grupos",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "pendiente_facturable",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "pendiente_picking",
+      "type": "NoFilter"
+    },
+    {
+      "source": "puente",
+      "target": "vencidos_valor",
+      "type": "NoFilter"
     }
   ]
 }

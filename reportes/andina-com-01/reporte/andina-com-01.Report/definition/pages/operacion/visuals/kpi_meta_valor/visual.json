@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Meta vigente"
+                  "Property": "Meta vigente tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Meta vigente",
-              "nativeQueryRef": "Meta vigente",
+              "queryRef": "FactVentaLinea.Meta vigente tarjeta",
+              "nativeQueryRef": "Meta vigente tarjeta",
               "active": true
             }
           ]

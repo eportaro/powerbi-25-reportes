@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Pendiente confirmado"
+                  "Property": "Pendiente confirmado tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Pendiente confirmado",
-              "nativeQueryRef": "Pendiente confirmado",
+              "queryRef": "FactVentaLinea.Pendiente confirmado tarjeta",
+              "nativeQueryRef": "Pendiente confirmado tarjeta",
               "active": true
             }
           ]

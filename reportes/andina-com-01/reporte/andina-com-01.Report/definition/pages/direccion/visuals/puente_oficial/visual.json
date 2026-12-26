@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Venta oficial empresa"
+                  "Property": "Venta oficial empresa tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Venta oficial empresa",
-              "nativeQueryRef": "Venta oficial empresa",
+              "queryRef": "FactVentaLinea.Venta oficial empresa tarjeta",
+              "nativeQueryRef": "Venta oficial empresa tarjeta",
               "active": true,
               "displayName": "Venta neta oficial · DAX"
             }

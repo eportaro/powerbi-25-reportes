@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Facturable pendiente de picking"
+                  "Property": "Facturable pendiente de picking tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Facturable pendiente de picking",
-              "nativeQueryRef": "Facturable pendiente de picking",
+              "queryRef": "FactVentaLinea.Facturable pendiente de picking tarjeta",
+              "nativeQueryRef": "Facturable pendiente de picking tarjeta",
               "active": true,
               "displayName": "Pendiente de picking"
             }

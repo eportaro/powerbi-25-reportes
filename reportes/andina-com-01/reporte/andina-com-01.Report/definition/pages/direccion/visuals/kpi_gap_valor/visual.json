@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Faltante a meta"
+                  "Property": "Faltante a meta tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Faltante a meta",
-              "nativeQueryRef": "Faltante a meta",
+              "queryRef": "FactVentaLinea.Faltante a meta tarjeta",
+              "nativeQueryRef": "Faltante a meta tarjeta",
               "active": true
             }
           ]

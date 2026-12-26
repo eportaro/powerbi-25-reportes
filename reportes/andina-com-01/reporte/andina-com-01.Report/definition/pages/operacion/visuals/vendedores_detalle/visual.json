@@ -103,11 +103,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Avance esperado"
+                  "Property": "Avance esperado con meta"
                 }
               },
-              "queryRef": "FactVentaLinea.Avance esperado",
-              "nativeQueryRef": "Avance esperado",
+              "queryRef": "FactVentaLinea.Avance esperado con meta",
+              "nativeQueryRef": "Avance esperado con meta",
               "active": true,
               "displayName": "Esperado"
             },

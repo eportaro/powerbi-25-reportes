@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Venta neta"
+                  "Property": "Venta neta tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Venta neta",
-              "nativeQueryRef": "Venta neta",
+              "queryRef": "FactVentaLinea.Venta neta tarjeta",
+              "nativeQueryRef": "Venta neta tarjeta",
               "active": true
             }
           ]

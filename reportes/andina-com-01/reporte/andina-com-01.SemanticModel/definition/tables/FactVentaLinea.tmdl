@@ -210,6 +210,81 @@ table FactVentaLinea
 		displayFolder: 07 Lectura
 		lineageTag: 5a13cde6-605f-52db-944a-8af475b561b9
 
+	measure 'Meta vigente tarjeta' = ```
+			IF(ISBLANK([Meta vigente]),"Sin meta",FORMAT([Meta vigente],"""S/ ""#,0","es-PE"))
+			```
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: b1ee7996-6474-5086-b0af-7232eec64f12
+
+	measure 'Meta original tarjeta' = ```
+			IF(ISBLANK([Meta original]),"Sin meta",FORMAT([Meta original],"""S/ ""#,0","es-PE"))
+			```
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: b39a8465-b046-5542-b856-2a994ba2927d
+
+	measure 'Cumplimiento tarjeta' = ```
+			IF(ISBLANK([Meta vigente]),"Sin meta",FORMAT(COALESCE([Cumplimiento],0),"0.0%","es-PE"))
+			```
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: b6a35aa5-3f59-5d30-8d82-8e132b9d98d6
+
+	measure 'Faltante a meta tarjeta' = ```
+			IF(ISBLANK([Meta vigente]),"Sin meta",FORMAT(COALESCE([Faltante a meta],[Meta vigente]),"""S/ ""#,0","es-PE"))
+			```
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: 032f8d92-350b-52eb-bbd9-f01f8e8ba8b6
+
+	measure 'Venta oficial empresa tarjeta' = ```
+			IF(ISCROSSFILTERED(DimCliente) || ISCROSSFILTERED(DimProducto) || ISCROSSFILTERED(DimDocumento) || ISCROSSFILTERED(DimVendedor) || ISCROSSFILTERED(DimZonaComercial) || ISCROSSFILTERED(DimRegionAtencion),"Solo empresa",FORMAT(COALESCE([Venta oficial empresa],0),"""S/ ""#,0","es-PE"))
+			```
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: 6597d93b-eae6-5ed7-ae08-e34f9c132eb5
+
+	measure 'Venta neta tarjeta' = ```
+			COALESCE([Venta neta],0)
+			```
+		formatString: "S/ "#,0.00;("S/ "#,0.00);"S/ "0.00
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: 61c5756e-2fe1-5f6a-bdd2-3d3176aebdb3
+
+	measure 'Pendiente confirmado tarjeta' = ```
+			COALESCE([Pendiente confirmado],0)
+			```
+		formatString: "S/ "#,0.00;("S/ "#,0.00);"S/ "0.00
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: 88ac83a3-4b68-55ea-a088-9811e84023f4
+
+	measure 'Facturable este mes tarjeta' = ```
+			COALESCE([Facturable este mes],0)
+			```
+		formatString: "S/ "#,0.00;("S/ "#,0.00);"S/ "0.00
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: 6a3569d1-b824-5c71-ab54-85c7ccf851ce
+
+	measure 'Facturable pendiente de picking tarjeta' = ```
+			COALESCE([Facturable pendiente de picking],0)
+			```
+		formatString: "S/ "#,0.00;("S/ "#,0.00);"S/ "0.00
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: c4562ae7-8f92-5e1d-9637-b3ae5a9c92c6
+
+	measure 'Avance esperado con meta' = ```
+			IF(ISBLANK([Meta vigente]),BLANK(),[Avance esperado])
+			```
+		formatString: 0.0%
+		isHidden
+		displayFolder: 08 Tarjetas
+		lineageTag: 6b05df07-c806-50de-92b7-c451b806a1ab
+
 	column DocumentoKey
 		dataType: string
 		isHidden

@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Meta original"
+                  "Property": "Meta original tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Meta original",
-              "nativeQueryRef": "Meta original",
+              "queryRef": "FactVentaLinea.Meta original tarjeta",
+              "nativeQueryRef": "Meta original tarjeta",
               "active": true,
               "displayName": "meta original"
             }

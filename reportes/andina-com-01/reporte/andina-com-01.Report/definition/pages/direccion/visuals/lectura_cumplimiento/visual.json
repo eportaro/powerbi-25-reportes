@@ -23,11 +23,11 @@
                       "Entity": "FactVentaLinea"
                     }
                   },
-                  "Property": "Cumplimiento"
+                  "Property": "Cumplimiento tarjeta"
                 }
               },
-              "queryRef": "FactVentaLinea.Cumplimiento",
-              "nativeQueryRef": "Cumplimiento",
+              "queryRef": "FactVentaLinea.Cumplimiento tarjeta",
+              "nativeQueryRef": "Cumplimiento tarjeta",
               "active": true,
               "displayName": "de la meta vigente alcanzada"
             }
